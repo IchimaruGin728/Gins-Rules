@@ -30505,7 +30505,6 @@ DOMAIN-SUFFIX,zndsk.com
 DOMAIN-SUFFIX,zoominfo.com
 DOMAIN-SUFFIX,moon.fm
 
-404: Not Found
 # NAME: 深巷有喵的「Proxy」规则
 # AUTHOR: Rabbit-Spec
 # REPO: https://github.com/Rabbit-Spec/Surge
@@ -57849,5 +57848,6 @@ DOMAIN-SUFFIX,zzdh99.com
 DOMAIN-SUFFIX,zzgays.com
 DOMAIN-SUFFIX,zzycdz.com
 
+404: Not Found
 203.208.32.0/19
 
