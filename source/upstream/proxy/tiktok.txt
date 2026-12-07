@@ -43,11 +43,10 @@ HOST-KEYWORD,musical.ly,TikTok
 HOST-KEYWORD,tiktok,TikTok
 USER-AGENT,TikTok*,TikTok
 
-404: Not Found
 # NAME: 深巷有喵的「TikTok」规则
 # AUTHOR: Rabbit-Spec
 # REPO: https://github.com/Rabbit-Spec/Surge
-# UPDATED: 2026.12.06 09:18:46
+# UPDATED: 2026.12.07 09:30:31
 # TOTAL: 10
 
 # ======= 手动维护规则 ========
@@ -63,6 +62,7 @@ DOMAIN-SUFFIX,tiktok.com
 DOMAIN-SUFFIX,tiktokv.com
 DOMAIN-KEYWORD,tiktok
 
+404: Not Found
 #!name=TikTok
 #!desc=分流选择支持的地区
 #!author=奶思

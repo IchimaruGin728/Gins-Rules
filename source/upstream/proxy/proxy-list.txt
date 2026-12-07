@@ -1,3 +1,4 @@
+404: Not Found
 000webhost.com
 01.org
 02weqj32.com
@@ -30508,7 +30509,7 @@ DOMAIN-SUFFIX,moon.fm
 # NAME: 深巷有喵的「Proxy」规则
 # AUTHOR: Rabbit-Spec
 # REPO: https://github.com/Rabbit-Spec/Surge
-# UPDATED: 2026.12.06 09:18:46
+# UPDATED: 2026.12.07 09:30:31
 # TOTAL: 27324
 
 # ======= 手动维护规则 ========
@@ -57848,6 +57849,5 @@ DOMAIN-SUFFIX,zzdh99.com
 DOMAIN-SUFFIX,zzgays.com
 DOMAIN-SUFFIX,zzycdz.com
 
-404: Not Found
 203.208.32.0/19
 
