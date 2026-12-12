@@ -1,15 +1,19 @@
+404: Not Found
+404: Not Found
+404: Not Found
 logs.ads.vungle.com
-+.chinaciaf.org
-+.addthis.com
-+.addthiscdn.com
-+.addthisedge.com
 +.datayi.cn
 +.gio.ren
 +.giocdn.com
 +.growin.cn
 +.growingio.cn
 +.growingio.com
++.getsentry.com
++.sentry.dev
++.sentry.io
++.sentry-cdn.com
 +.pubmatic.com
++.taboola.com
 +.uberads.com
 +.exosrv.com
 +.aaxads.com
@@ -39,7 +43,7 @@ logs.ads.vungle.com
 +.go2.global
 +.gozendata.com
 +.gz-data.com
-+.ipinyou.com
++.gzads.com
 +.zhugeapi.net
 +.imglnkc.com
 +.imglnkd.com
@@ -61,9 +65,9 @@ logs.ads.vungle.com
 +.trafficfactory.biz
 +.reachmax.cn
 +.optaim.com
-+.taboola.com
++.ipinyou.com
 +.iabchina.cn
-+.gzads.com
++.chinaciaf.org
 +.s4yxaqyq95.com
 +.51y5.net
 +.51.la
@@ -83,12 +87,11 @@ logs.ads.vungle.com
 +.atom-data.io
 +.toboads.com
 +.analytics-data.io
-+.getsentry.com
-+.sentry.dev
-+.sentry.io
-+.sentry-cdn.com
-+.static.hotjar.com
-+.ipinyou.com.cn
++.addthis.com
++.addthiscdn.com
++.addthisedge.com
++.pubmatic.co.jp
++.tm-banners.gamingadult.com
 +.zxid-m.mobileservice.cn
 +.advapi.joyplus.tv
 +.advapikj.joyplus.tv
@@ -101,18 +104,18 @@ logs.ads.vungle.com
 +.click.ali213.net
 +.hubcloud.com.cn
 +.ad.12306.cn
-+.pubmatic.co.jp
++.ipinyou.com.cn
 +.static.javhd.com
 +.zxid-api.mobileservice.cn
 +.img-bss.csdn.net
-+.tm-banners.gamingadult.com
 +.adeng.hpplay.cn
-+.a.adtng.com
 +.adc.hpplay.cn
++.static.hotjar.com
++.jl3.yjaxa.top
 +.js-agent.newrelic.com
 +.static.sensorsdata.cn
 +.shhs-ydd8x2.yjrmss.cn
-+.jl3.yjaxa.top
++.a.adtng.com
 +.evt.mxplay.com
 +.decide.mixpanel.com
 +.ad.wang502.com
@@ -148,6 +151,11 @@ logs.ads.vungle.com
 +.spotxchange.com
 +.unimhk.com
 +.upapi.net
++.openx.net
++.openxadexchange.com
++.openxcdn.net
++.openxenterprise.com
++.openxmarket.asia
 +.adjust.com
 +.adjust.io
 +.adjust.net.in
@@ -155,11 +163,9 @@ logs.ads.vungle.com
 +.clearbit.com
 +.clearbitjs.com
 +.clearbitscripts.com
-+.openx.net
-+.openxadexchange.com
-+.openxcdn.net
-+.openxenterprise.com
-+.openxmarket.asia
++.ogury.co
++.ogury.com
++.presage.io
 +.segment.com
 +.segment.io
 +.segmenthub.com
@@ -168,35 +174,10 @@ logs.ads.vungle.com
 +.supersonic.com
 +.supersonicads.com
 +.supersonicads-a.akamaihd.net
-sentry.hetzner.company
-+.dt.dbankcloud.ru
-o4504926511693824.ingest.sentry.io
-sentry.iptv.rt.ru
-+.adx.36kr.com
-stats.avito.ru
-metrika.kontur.ru
-sentry.kontur.host
-+.adbkwai.com
-+.adkwai.com
-+.adukwai.com
-+.e.kuaishou.cn
-+.e.kuaishou.com
-log-sdk.gifshow.com
-wlog.kuaishou.com
-apilog-web.acfun.cn
-+.neon.click
-+.sbermarketing.ru
-+.ads.sber.ru
-visor.sberbank.ru
-error-tracking.megamarket.tech
-metrics.21-school.ru
-sentry.sberauto.com
-tracing-http.megamarket.tech
-+.clickstream.sberbank.ru
-adeventtracker.spotify.com
-adstudio-assets.scdn.co
-bloodhound.spotify.com
-+.ad.cctv.com
++.logger.qmai.cn
++.tracking.mcdonalds.com.cn
++.trackingprd.hwwt8.com
++.trackserver.shuxinyc.com
 +.2mdn-cn.net
 +.2mdn.net
 +.admob-cn.com
@@ -251,403 +232,13 @@ bloodhound.spotify.com
 +.urchin.com
 analytics.google.com
 +.ads.youtube.com
-+.ads.yahoo.com
-+.gemini.yahoo.com
-+.ysm.yahoo.com
-+.ad.mail.ru
-+.ads.viqeo.tv
-+.adsadvisor.io
-+.alt-ad.mail.ru
-+.cxhub.ru
-+.myadx.net
-+.r.mail.ru
-+.radar.imgsmail.ru
-+.relap.mail.ru
-+.target.my.com
-+.top-fwz1.mail.ru
-+.trace-flow.ru
-+.tracker-api.my.com
-+.tracker.my.com
-1l-hit.mail.ru
-1l-hit.vkplay.ru
-ad4.mail.ru
-ads-integration.rustore.ru
-ads.dahlmessenger.com
-ads.icq.com
-ads.rustore.ru
-adsapp.dahlmessenger.com
-adsapp.telega.info
-adsapp.stage.telega.info
-adv.rustore.ru
-alt-r.my.com
-an.mail.ru
-b2.mail.ru
-bs.mail.ru
-click.rustore.ru
-pixel.rustore.ru
-r0.mail.ru
-r0.mradx.net
-r1.mail.ru
-reklama.mail.ru
-rs.mail.ru
-stacks.vk-portal.net
-t.mail.ru
-top-staging.mail.ru
-whiteline.mail.ru
-xray.mail.ru
-+.ms.dzen.ru
-+.adv.vk.com
-+.analytics.vk.com
-+.ms.vk.com
-+.ms.vk.ru
-+.target.vk.ru
-+.vk-analytics.ru
-adblogger.vk.com
-adblogger.vk.ru
-ads.vk.com
-ads.vk.ru
-adv.vk.ru
-advk.vk.ru
-analytics.vk.ru
-target.vk.com
-+.apptracer.ru
-+.metrics.viqeo.tv
-sentry-ng.g.smailru.net
-srch-telemeter10.g.smailru.net
-sentry.dev-my.com
-sentry.dev-my.games
-sentry.rustore.ru
-sentry.viqeo.tv
-stats.dahlmessenger.com
-stats.dev.telega.info
-stats.rustore.ru
-stats.telega.info
-+.log.dzen.ru
-stats.vk-portal.net
-+.analytics.facebook.com
-+.facebookads.com
-+.pixel.facebook.com
-+.graph.instagram.com
-+.graph-fallback.instagram.com
-+.analytics.cloud.unity3d.com
-+.perf.cloud.unity3d.com
-+.perf-events.cloud.unity3d.com
-+.config.uca.cloud.unity3d.com
-+.cdp.cloud.unity3d.com
-+.prd-lender.cdp.internal.unity3d.com
-+.iads.unity3d.com
-+.unityads.unity3d.com
-+.crash2.zhihu.com
-+.zhihu-web-analytics.zhihu.com
-+.c.sayhi.360.cn
-+.fenxi.360.cn
-+.fenxi.com
-+.lianmeng.360.cn
-+.mediav.com
-+.mvad.com
-+.qhupdate.com
-+.s.360.cn
-+.s.so.360.cn
-+.s.union.360.cn
-+.ads-twitter.com
-ads.x5.ru
-ads.x5media.ru
-sentry.x5.ru
-+.e.mindbox.ru
-+.g.mindbox.ru
-+.s.mindbox.ru
-api-js.mindbox.ru
-api-ru.mindbox.cloud
-api-staging.mindbox.ru
-api.mindbox.cloud
-api.mindbox.ru
-sentry.mindbox.ru
-sentry.popmechanic.ru
-+.ad-cdn.qingting.fm
-+.ad-cdn.qtfm.cn
-+.ad.qingting.fm
-+.ad.qtfm.cn
-+.adlaunch.qingting.fm
-+.adlaunch.qtfm.cn
-+.ads-uo.api.leiniao.com
-+.ads-ut.api.leiniao.com
-+.ads.api.my7v.com
-+.euads-o.api.leiniao.com
-+.hwads-t.api.my7v.com
-+.testads.api.my7v.com
-+.ads-api-o.api.leiniao.com
-+.ads-o.res.leiniao.com
-+.ads-api-t.my7v.com
-+.isms-o.api.my7v.com
-+.amazon-adsystem.com
-+.serving-sys.com
-+.api-secure.amplitude.com
-+.api-secure.eu.amplitude.com
-+.api-sr.amplitude.com
-+.api-sr.eu.amplitude.com
-+.api.amplitude.com
-+.api.eu.amplitude.com
-+.api2.amplitude.com
-+.assistant-api.amplitude.com
-+.assistant-api.eu.amplitude.com
-+.cdn.amplitude.com
-+.cdn.eu.amplitude.com
-+.engagement-static.amplitude.com
-+.engagement-static.eu.amplitude.com
-+.gs.amplitude.com
-+.gs.eu.amplitude.com
-+.lab.amplitude.com
-+.lab.eu.amplitude.com
-+.regionconfig.amplitude.com
-+.regionconfig.eu.amplitude.com
-+.sr-client-cfg.amplitude.com
-+.sr-client-cfg.eu.amplitude.com
-+.ads-api.duolingo.com
-+.analytics.vpc.duolingo.com
-+.metrics.duolingo.com
-+.ad.m.iqiyi.com
-+.afp.iqiyi.com
-+.c.uaa.iqiyi.com
-+.cloudpush.iqiyi.com
-+.cupid.iqiyi.com
-+.msg.video.qiyi.com
-+.msg2.video.qiyi.com
-+.policy.video.iqiyi.com
-+.ifacelog.iqiyi.com
-+.mbdlog.iqiyi.com
-+.ads-union.jd.com
-+.ads.union.jd.com
-+.c-nfa.jd.com
-+.cps.360buy.com
-+.gia.jd.com
-+.img-x.jd.com
-+.jzt.jd.com
-+.stat.m.jd.com
-+.clarity.ms
-+.microsoftads.com
-+.msads.net
-+.bingads.com
-+.nelreports.net
-+.browser.events.data.msn.cn
-+.browser.events.data.msn.com
++.a.mts.ru
++.obs.mts.ru
++.collector.xhamster.com
++.syh.zybang.com
 ads-img.mozilla.org
 ads.mozilla.org
-ad.ozone.ru
-adv.ozon.ru
-agency-adv.ozon.ru
-analytics-adv.ozon.ru
-beginners-adv.ozon.ru
-google-analytics-suite.ozon.ru
-loyalnost-adv.ozon.ru
-new-adv.ozon.ru
-prodvizhenie-adv.ozon.ru
-questions-adv.ozon.ru
-xapi.ozon.by
-xapi.ozon.com
-xapi.ozon.com.by
-xapi.ozon.com.kz
-xapi.ozon.kz
-xapi.ozon.ru
-xapi.ozonru.me
-sentry.ozon.ru
-+.ad.games.dmm.com
-+.bluekai.com
-+.fout.jp
-+.gmossp-sp.jp
-+.i-mobile.co.jp
-+.im-apps.net
-+.impact-ad.jp
-+.ladsp.com
-+.microad.co.jp
-+.microad.jp
-+.socdm.com
 +.ads-pixiv.net
-+.ad.sina.com.cn
-+.ad.us.sinaimg.cn
-+.adbox.sina.com.cn
-+.adimg.mobile.sina.cn
-+.adimg.uve.weibo.com
-+.ads.sina.com
-+.alitui.weibo.com
-+.biz.weibo.com
-+.click.uve.mobile.sina.cn
-+.click.uve.weibo.com
-+.log.mix.sina.com.cn
-+.mixer.sina.cn
-+.p4p.sina.com.cn
-+.rs.sinajs.cn
-+.sa.sina.cn
-+.sdkclick.mobile.sina.cn
-+.wapwbclick.mobile.sina.cn
-+.wbclick.mobile.sina.cn
-+.beacon.sina.com.cn
-+.log.sina.cn
-+.log2.sina.cn
-+.sbeacon.sina.com.cn
-+.slog.sina.cn
-+.slog.sina.com.cn
-+.samsungadhub.com
-+.samsungads.com
-+.tdsdk.cpatrk.net
-+.syh.zybang.com
-+.a.alimama.cn
-+.adtrack.quark.cn
-+.fourier.taobao.com
-+.g.click.taobao.com
-+.marketing.alibaba.com
-+.nbsdk-baichuan.taobao.com
-+.tns.simba.taobao.com
-+.track.lc.quark.cn
-+.acjs.aliyun.com
-+.alimama.alicdn.com
-+.atanx.alicdn.com
-+.atanx2.alicdn.com
-+.baichuan-sdk.alicdn.com
-+.nbsdk-baichuan.alicdn.com
-+.tce.alicdn.com
-+.optimus-ads.amap.com
-+.ads.uc.cn
-+.adslot.uc.cn
-+.aaid.umeng.com
-+.ar.umeng.com
-+.aspect-upush.umeng.com
-+.audid.umeng.com
-+.ccs.umeng.com
-+.log.umtrack.com
-+.new-aaid.umeng.com
-+.new-aaid.umeng.com.gds.alibabadns.com
-+.oc.umeng.com
-+.resolve.umeng.com
-+.utoken.umeng.com
-+.w.cnzz.com
-+.z.gds.cnzz.com
-+.ad.api.3g.youku.com
-+.ad.api.mobile.youku.com
-+.ad.mobile.youku.com
-+.atm.youku.com
-+.ems.youku.com
-+.guanggaoad.youku.com
-+.mobilemsg.youku.com
-+.msg.youku.com
-+.pl.youku.com
-+.yk-ssp.ad.youku.com
-+.ykad-data.youku.com
-+.adash-c.m.taobao.com
-+.adash-c.ut.taobao.com
-+.adash.m.taobao.com
-+.adashbc.m.taobao.com
-+.adashbc.ut.taobao.com
-+.adashx.m.taobao.com
-+.adashx4ae.ut.taobao.com
-+.adashx4yt.m.taobao.com
-+.adashxgc.ut.taobao.com
-+.adsh.m.taobao.com
-+.c-adash.m.taobao.com
-+.h-adashx.ut.taobao.com
-+.h-adashx4yt.ut.taobao.com
-+.m-adash.m.taobao.com
-+.retcode.taobao.com
-+.v6-adashx.ut.taobao.com
-+.adash-emas.cn-hangzhou.aliyuncs.com
-+.adash.man.aliyuncs.com
-+.adashx.ut.amap.com
-+.dualstack-logs.amap.com
-+.logs.amap.com
-+.v6-adashx.ut.amap.com
-+.v6-adashx.ut.cainiao.com
-+.adashx.ut.ele.me
-+.h-adashx.ut.ele.me
-+.v6-adashx.ut.ele.me
-+.alog.umeng.com
-+.alog.umengcloud.com
-+.alogs.umeng.com
-+.alogus.umeng.com
-+.cnlogs.umeng.com
-+.cnlogs.umengcloud.com
-+.plbslog.umeng.com
-+.ulogs.umeng.com
-+.ulogs.umengcloud.com
-+.adashx.ut.youku.com
-+.e.stat.ykimg.com
-+.h-adashx.ut.youku.com
-+.lstat.youku.com
-+.p-log.ykimg.com
-+.passport-log.youku.com
-+.s-adashx.ut.youku.com
-+.stat.youku.com
-+.statis.api.3g.youku.com
-+.v6-adashx.ut.youku.com
-disney.my.sentry.io
-+.kurogames-ads.com
-+.log-upload.mihoyo.com
-+.log-upload-os.hoyoverse.com
-+.youdaoads.com
-+.a.youdao.com
-+.admusicpic.music.126.net
-+.ads.music.126.net
-+.g.163.com
-+.iadmat.nosdn.127.net
-+.iadmatapk.nosdn.127.net
-+.iadmusicmat.music.126.net
-+.iadmusicmatvideo.music.126.net
-+.analytics.163.com
-+.crash.163.com
-+.crashlytics.163.com
-+.sentry.music.163.com
-+.adsgram.ai
-+.adscdn.baidu.com
-+.adx.xiaodutv.com
-+.afd.baidu.com
-+.afdconf.baidu.com
-+.baifen.music.baidu.com
-+.bzclk.baidu.com
-+.cb.baidu.com
-+.cbjs.baidu.com
-+.cm.baidu.com
-+.cpro.baidu.com
-+.cpro.baidustatic.com
-+.cpu.baidu.com
-+.cstm.baidu.com
-+.drmcmm.baidu.com
-+.duiwai.baidu.com
-+.dup.baidustatic.com
-+.eclick.baidu.com
-+.ecma.bdimg.com
-+.ecmb.bdimg.com
-+.ecmc.bdimg.com
-+.eduad.baidu.com
-+.eiv.baidu.com
-+.fclick.baidu.com
-+.h2tcbox.baidu.com
-+.hao123union.baidu.com
-+.hm.baidu.com
-+.hmma.baidu.com
-+.imgstat.baidu.com
-+.iwanad.baidu.com
-+.miaowu.baidu.com
-+.mipcache.bdstatic.com
-+.mobads.baidu.com
-+.mobads-logs.baidu.com
-+.mobads-pre-config.cdn.bcebos.com
-+.mountain.zhidao.baidu.com
-+.nsclick.baidu.com
-+.nsclickvideo.baidu.com
-+.pos.baidu.com
-+.sclick.baidu.com
-+.spcode.baidu.com
-+.tcbox.baidu.com
-+.ubmcvideo.baidustatic.com
-+.union.baidu.com
-+.unionimage.baidu.com
-+.wangmeng.baidu.com
-+.wkctj.baidu.com
-+.wm.baidu.com
-+.zz.bdstatic.com
-+.fclog.baidu.com
-+.pimlog.baidu.com
-+.insights-collector.gog.com
-ad-channel.diwodiwo.xyz
-ad-display.diwodiwo.xyz
 +.tencentads.com
 +.ad.browser.qq.com
 +.ad.qq.com
@@ -721,92 +312,95 @@ ad-display.diwodiwo.xyz
 +.report.tencentmusic.com
 +.stat.y.qq.com
 +.htrace.wetvinfo.com
-ads-gate.wildberries.ru
-ads-media.wildberries.ru
-ads.wildberries.ru
-advert-api.wb.ru
-advert-api-sandbox.wb.ru
-advert-media-api.wb.ru
-advert-api.wildberries.ru
-advert-api-sandbox.wildberries.ru
-advert-media-api.wildberries.ru
-marketing-info.wildberries.ru
-analytics-stage.wildberries.ru
-analytics.wildberries.ru
-marketplace-sentry.wb.ru
-sentry.wb.ru
-web-analytics.wildberries.ru
-+.click.hunantv.com
-+.da.hunantv.com
-+.da.mgtv.com
-+.res.hunantv.com
-+.log.hunantv.com
-+.log.v2.hunantv.com
-+.ad.api.moji.com
-+.adnet.sohu.com
-+.ads.sohu.com
-+.adv-sv-show.focus.cn
-+.adv-sv-stat.focus.cn
-+.assp.sohu.com
-+.bdu.focus.cn
-+.fpb.sohu.com
-+.imp.go.sohu.com
-+.m.aty.sohu.com
-+.p.aty.sohu.com
-+.pv.hd.sohu.com
-+.pv.sohu.com
-+.qpb.sohu.com
-+.qpb1.sohu.com
-+.reke.at.sohu.com
-+.track.sohu.com
-+.collector.xhamster.com
-+.adfox.ru
-+.adfox.yandex.ru
-+.admetrica.ru
-+.ads.yandex
-+.ads.yandex.ru
-+.adv.yandex.com
-+.adv.yandex.ru
-+.an.yandex.ru
-+.bs.yandex.ru
-+.clck.yandex.ru
-+.yads.tech
-+.yango-ads.com
-adfstat.yandex.ru
-ads.yandex.com
-ads.yango.com
-adsdk.yandex.ru
-amc.yandex.ru
-clck.yandex.com
-clck.yandex.net
-clck.yango.com
-informer.yandex.ru
-pixel.yandex.com
-report.ap.yandex-net.ru
-+.appmetrica.yandex.com
-+.appmetrica.yandex.net
-+.appmetrica.yandex.ru
-+.appmetrica.yango.com
-+.counter.yandex.ru
-+.mc.yandex.ru
-+.metrika.yandex.com
-+.metrika.yandex.net
-+.metrika.yandex.ru
-+.webvisor.com
-+.webvisor.org
-+.yandex-metrica.ru
-+.yandexmetrica.com
-analytics.mobile.yandex.net
-log.strm.yandex.ru
-mc.yandex.com
-mc.yandex.net
-mc.yango.com
-browser-intake-datadoghq.com
-o207216.ingest.sentry.io
-o207216.ingest.us.sentry.io
-o33249.ingest.sentry.io
-o33249.ingest.us.sentry.io
-openai.qualtrics.com
++.adash-c.m.taobao.com
++.adash-c.ut.taobao.com
++.adash.m.taobao.com
++.adashbc.m.taobao.com
++.adashbc.ut.taobao.com
++.adashx.m.taobao.com
++.adashx4ae.ut.taobao.com
++.adashx4yt.m.taobao.com
++.adashxgc.ut.taobao.com
++.adsh.m.taobao.com
++.c-adash.m.taobao.com
++.h-adashx.ut.taobao.com
++.h-adashx4yt.ut.taobao.com
++.m-adash.m.taobao.com
++.retcode.taobao.com
++.v6-adashx.ut.taobao.com
++.adashx.ut.ele.me
++.h-adashx.ut.ele.me
++.v6-adashx.ut.ele.me
++.adash-emas.cn-hangzhou.aliyuncs.com
++.adash.man.aliyuncs.com
++.v6-adashx.ut.cainiao.com
++.alog.umeng.com
++.alog.umengcloud.com
++.alogs.umeng.com
++.alogus.umeng.com
++.cnlogs.umeng.com
++.cnlogs.umengcloud.com
++.plbslog.umeng.com
++.ulogs.umeng.com
++.ulogs.umengcloud.com
++.adashx.ut.youku.com
++.e.stat.ykimg.com
++.h-adashx.ut.youku.com
++.lstat.youku.com
++.p-log.ykimg.com
++.passport-log.youku.com
++.s-adashx.ut.youku.com
++.stat.youku.com
++.statis.api.3g.youku.com
++.v6-adashx.ut.youku.com
++.adashx.ut.amap.com
++.dualstack-logs.amap.com
++.logs.amap.com
++.v6-adashx.ut.amap.com
++.a.alimama.cn
++.adtrack.quark.cn
++.fourier.taobao.com
++.g.click.taobao.com
++.marketing.alibaba.com
++.nbsdk-baichuan.taobao.com
++.tns.simba.taobao.com
++.track.lc.quark.cn
++.ads.uc.cn
++.adslot.uc.cn
++.acjs.aliyun.com
++.alimama.alicdn.com
++.atanx.alicdn.com
++.atanx2.alicdn.com
++.baichuan-sdk.alicdn.com
++.nbsdk-baichuan.alicdn.com
++.tce.alicdn.com
++.aaid.umeng.com
++.ar.umeng.com
++.aspect-upush.umeng.com
++.audid.umeng.com
++.ccs.umeng.com
++.log.umtrack.com
++.new-aaid.umeng.com
++.new-aaid.umeng.com.gds.alibabadns.com
++.oc.umeng.com
++.resolve.umeng.com
++.utoken.umeng.com
++.w.cnzz.com
++.z.gds.cnzz.com
++.ad.api.3g.youku.com
++.ad.api.mobile.youku.com
++.ad.mobile.youku.com
++.atm.youku.com
++.ems.youku.com
++.guanggaoad.youku.com
++.mobilemsg.youku.com
++.msg.youku.com
++.pl.youku.com
++.yk-ssp.ad.youku.com
++.ykad-data.youku.com
++.optimus-ads.amap.com
++.amazon-adsystem.com
++.serving-sys.com
 +.ad.toutiao.com
 +.bds.snssdk.com
 +.byteadverts.com
@@ -851,46 +445,198 @@ rtlog3-applog.fqnovel.com
 rtlog5-applog-hl.fqnovel.com
 rtlog5-applog.fqnovel.com
 +.analytics.tiktok.com
-api-eu.carrotquest.app
-api-eu.carrotquest.io
-api-ru.carrotquest.app
-api-ru.carrotquest.io
-api-secure.carrotquest.app
-api-secure.carrottrack.app
-api.carrotquest.app
-api.carrotquest.io
-api.carrottrack.app
-api.dashly.app
-api.dashlytrack.app
-+.logger.qmai.cn
-+.tracking.mcdonalds.com.cn
-+.trackingprd.hwwt8.com
-+.trackserver.shuxinyc.com
-+.apple.www.letv.com
-+.ark.letv.com
-+.dc.letv.com
-+.g3.letv.com
-+.snapads.com
-+.advertising.adobe.com
-+.demdex.net
-+.tubemogul.com
-+.advertising.apple.com
-+.api-adservices.apple.com
-+.iadsdk.apple.com
-+.iad.apple.com
-+.qwapi.com
++.neon.click
++.sbermarketing.ru
++.ads.sber.ru
+visor.sberbank.ru
+error-tracking.megamarket.tech
+metrics.21-school.ru
+sentry.sberauto.com
+tracing-http.megamarket.tech
++.clickstream.sberbank.ru
+adeventtracker.spotify.com
+adstudio-assets.scdn.co
+bloodhound.spotify.com
++.crash2.zhihu.com
++.zhihu-web-analytics.zhihu.com
++.kurogames-ads.com
++.adx.36kr.com
 +.click.gamersky.com
 +.ja.gamersky.com
 +.ja1.gamersky.com
 +.ja2.gamersky.com
 +.wmbd.gamersky.com
-+.a.mts.ru
-+.obs.mts.ru
+sentry.hetzner.company
++.log-upload-os.hoyoverse.com
++.log-upload.mihoyo.com
++.youdaoads.com
++.a.youdao.com
++.admusicpic.music.126.net
++.ads.music.126.net
++.g.163.com
++.iadmat.nosdn.127.net
++.iadmatapk.nosdn.127.net
++.iadmusicmat.music.126.net
++.iadmusicmatvideo.music.126.net
++.analytics.163.com
++.crash.163.com
++.crashlytics.163.com
++.sentry.music.163.com
+sentry.iptv.rt.ru
++.adfox.ru
++.adfox.yandex.ru
++.admetrica.ru
++.ads.yandex
++.ads.yandex.ru
++.adv.yandex.com
++.adv.yandex.ru
++.an.yandex.ru
++.bs.yandex.ru
++.clck.yandex.ru
++.yads.tech
++.yango-ads.com
+adfstat.yandex.ru
+ads.yandex.com
+ads.yango.com
+adsdk.yandex.ru
+amc.yandex.ru
+clck.yandex.com
+clck.yandex.net
+clck.yango.com
+informer.yandex.ru
+pixel.yandex.com
+report.ap.yandex-net.ru
++.appmetrica.yandex.com
++.appmetrica.yandex.net
++.appmetrica.yandex.ru
++.appmetrica.yango.com
++.counter.yandex.ru
++.mc.yandex.ru
++.metrika.yandex.com
++.metrika.yandex.net
++.metrika.yandex.ru
++.webvisor.com
++.webvisor.org
++.yandex-metrica.ru
++.yandexmetrica.com
+analytics.mobile.yandex.net
+log.strm.yandex.ru
+mc.yandex.com
+mc.yandex.net
+mc.yango.com
+stats.avito.ru
++.clarity.ms
++.microsoftads.com
++.msads.net
++.bingads.com
++.nelreports.net
++.browser.events.data.msn.cn
++.browser.events.data.msn.com
++.ad.sina.com.cn
++.ad.us.sinaimg.cn
++.adbox.sina.com.cn
++.adimg.mobile.sina.cn
++.adimg.uve.weibo.com
++.ads.sina.com
++.alitui.weibo.com
++.biz.weibo.com
++.click.uve.mobile.sina.cn
++.click.uve.weibo.com
++.log.mix.sina.com.cn
++.mixer.sina.cn
++.p4p.sina.com.cn
++.rs.sinajs.cn
++.sa.sina.cn
++.sdkclick.mobile.sina.cn
++.wapwbclick.mobile.sina.cn
++.wbclick.mobile.sina.cn
++.beacon.sina.com.cn
++.log.sina.cn
++.log2.sina.cn
++.sbeacon.sina.com.cn
++.slog.sina.cn
++.slog.sina.com.cn
++.ads-twitter.com
++.dt.dbankcloud.ru
++.adsgram.ai
++.snapads.com
 +.ads.unitychina.cn
 +.splash-ads.cdn.unity.cn
 +.splash-ads.unitychina.cn
 +.unityads.unity.cn
 +.unityads.unitychina.cn
++.insights-collector.gog.com
++.click.hunantv.com
++.da.hunantv.com
++.da.mgtv.com
++.res.hunantv.com
++.log.hunantv.com
++.log.v2.hunantv.com
++.ads-union.jd.com
++.ads.union.jd.com
++.c-nfa.jd.com
++.cps.360buy.com
++.gia.jd.com
++.img-x.jd.com
++.jzt.jd.com
++.stat.m.jd.com
+ad-channel.diwodiwo.xyz
+ad-display.diwodiwo.xyz
++.adnet.sohu.com
++.ads.sohu.com
++.adv-sv-show.focus.cn
++.adv-sv-stat.focus.cn
++.assp.sohu.com
++.bdu.focus.cn
++.fpb.sohu.com
++.imp.go.sohu.com
++.m.aty.sohu.com
++.p.aty.sohu.com
++.pv.hd.sohu.com
++.pv.sohu.com
++.qpb.sohu.com
++.qpb1.sohu.com
++.reke.at.sohu.com
++.track.sohu.com
+metrika.kontur.ru
+sentry.kontur.host
++.api-secure.amplitude.com
++.api-secure.eu.amplitude.com
++.api-sr.amplitude.com
++.api-sr.eu.amplitude.com
++.api.amplitude.com
++.api.eu.amplitude.com
++.api2.amplitude.com
++.assistant-api.amplitude.com
++.assistant-api.eu.amplitude.com
++.cdn.amplitude.com
++.cdn.eu.amplitude.com
++.engagement-static.amplitude.com
++.engagement-static.eu.amplitude.com
++.gs.amplitude.com
++.gs.eu.amplitude.com
++.lab.amplitude.com
++.lab.eu.amplitude.com
++.regionconfig.amplitude.com
++.regionconfig.eu.amplitude.com
++.sr-client-cfg.amplitude.com
++.sr-client-cfg.eu.amplitude.com
++.analytics.cloud.unity3d.com
++.perf.cloud.unity3d.com
++.perf-events.cloud.unity3d.com
++.config.uca.cloud.unity3d.com
++.cdp.cloud.unity3d.com
++.prd-lender.cdp.internal.unity3d.com
++.iads.unity3d.com
++.unityads.unity3d.com
++.data.mistat.india.xiaomi.com
++.data.mistat.intl.xiaomi.com
++.data.mistat.rus.xiaomi.com
++.data.mistat.xiaomi.com
++.logupdate.avlyun.sec.miui.com
++.sentry.d.mi.com
++.sentry.d.xiaomi.net
++.stats.music.xiaomi.com
 +.a.market.xiaomi.com
 +.ad.intl.xiaomi.com
 +.ad.mi.com
@@ -904,129 +650,274 @@ api.dashlytrack.app
 +.tracker.ai.xiaomi.com
 +.tracker.xiaomixiaoai.com
 +.tracking.miui.com
-+.data.mistat.india.xiaomi.com
-+.data.mistat.intl.xiaomi.com
-+.data.mistat.rus.xiaomi.com
-+.data.mistat.xiaomi.com
-+.logupdate.avlyun.sec.miui.com
-+.sentry.d.mi.com
-+.sentry.d.xiaomi.net
-+.stats.music.xiaomi.com
-+.ogury.co
-+.ogury.com
-+.presage.io
-404: Not Found
-{
-  "version": 4,
-  "rules": [
-    {
-      "domain_suffix": [
-        "bsccdn.net",
-        "dyp2p-ali.douyucdn.cn",
-        "dyp2p-hw.douyucdn.cn",
-        "edge.mountaintoys.cn",
-        "kuiniuca.com",
-        "mcdn.bilivideo.cn",
-        "mcdn.bilivideo.com",
-        "onethingpcs.com",
-        "p2p-ali.douyucdn.cn",
-        "p2p.huya.com",
-        "p2p.qq.com",
-        "p2pchunk-hw.douyucdn.cn",
-        "p2pchunk-table.douyucdn.cn",
-        "p2pchunk-ws.douyucdn.cn",
-        "p2perrorlog.douyucdn.cn",
-        "p2plive-ali.douyucdn.cn",
-        "p2plive-ws.douyucdn.cn",
-        "p2plog.douyucdn.cn",
-        "p2ptun.qq.com",
-        "p2pupdate.gamedl.qq.com",
-        "p2pupgrade.gamedl.qq.com",
-        "p2pvod-ws.douyucdn.cn",
-        "pcdn.yximgs.com",
-        "pkoplink.com",
-        "saxysec.com",
-        "stun.douyucdn.cn",
-        "stun.hitv.com",
-        "stun1.douyucdn.cn",
-        "szbdyd.com",
-        "uhabo.com",
-        "xycdn.com"
-      ]
-    }
-  ]
-}
-
-404: Not Found
-# $ meta_title Sukka's Ruleset - Reject No Drop
-# $ meta_description This file This file contains rules for domain should be used with REJECT-NO-DROP policy.
-
-# Block YouTube QUIC -- Surge built-in QUIC blocking
-
-# >> P2P CDN (PCDN)
-DOMAIN-SUFFIX,p2p.qq.com
-DOMAIN-WILDCARD,p2p*.qq.com
-DOMAIN-SUFFIX,p2ptun.qq.com
-DOMAIN-SUFFIX,p2pupdate.gamedl.qq.com
-DOMAIN-SUFFIX,p2pupgrade.gamedl.qq.com
-DOMAIN-SUFFIX,tp2p.kg.qq.com
-DOMAIN-SUFFIX,stun.qqlive.qq.com
-DOMAIN-SUFFIX,kuiniuca.com
-DOMAIN-SUFFIX,onethingpcs.com
-DOMAIN-SUFFIX,p2p.huya.com
-DOMAIN-WILDCARD,p2p-*.douyucdn.cn
-DOMAIN-WILDCARD,p2pchunk-*.douyucdn.cn
-DOMAIN-WILDCARD,dyp2p-*.douyucdn.cn
-DOMAIN-SUFFIX,p2perrorlog.douyucdn.cn
-DOMAIN-WILDCARD,p2plive-*.douyucdn.cn
-# DOMAIN-WILDCARD,p2p*-ws.douyucdn.cn
-DOMAIN-SUFFIX,p2pvod-ws.douyucdn.cn
-DOMAIN-SUFFIX,p2plog.douyucdn.cn
-DOMAIN,stun.douyucdn.cn
-DOMAIN,stun1.douyucdn.cn
-DOMAIN-WILDCARD,stun*.douyucdn.cn
-DOMAIN-SUFFIX,pcdn.yximgs.com
-DOMAIN-KEYWORD,-p2p.pull.yximgs.com
-DOMAIN-KEYWORD,-p2p-v2.pull.yximgs.com
-DOMAIN-SUFFIX,pkoplink.com
-DOMAIN-SUFFIX,saxysec.com
-DOMAIN-SUFFIX,uhabo.com
-DOMAIN-SUFFIX,ietheivaicai.com # 牛链云 PCDN - https://www.niulink.io/
-DOMAIN-SUFFIX,gjfzpt.cn
-DOMAIN-SUFFIX,bsccdn.net
-DOMAIN-SUFFIX,mountaintoys.cn
-DOMAIN-SUFFIX,bvmlt.top
-DOMAIN-SUFFIX,yirujs.com # 江苏云工厂 CDN
-DOMAIN-SUFFIX,p2p.tracker.tv.sohu.com
-
-DOMAIN,qn-cdnfile1pcdn.msstatic.com
-DOMAIN,livewebbs2pcdn.msstatic.com
-
-# Xycdn
-DOMAIN-SUFFIX,xycdn.com
-DOMAIN-SUFFIX,p2cdn.com
-# YunFan
-DOMAIN-SUFFIX,yfp2p.net
-DOMAIN-SUFFIX,yfcdn.net
-DOMAIN-SUFFIX,cdnnodedns.cn
-DOMAIN-SUFFIX,yfcloud.com
-# PPIO Cloud
-DOMAIN-SUFFIX,ppio.cloud
-DOMAIN-SUFFIX,nexusedgeio.com
-# Jiedian Zhijia
-DOMAIN-SUFFIX,szbdyd.com
-DOMAIN-SUFFIX,tianwenca.com
-# Bilibili
-DOMAIN-SUFFIX,mcdn.bilivideo.cn
-DOMAIN-SUFFIX,mcdn.bilivideo.com
-DOMAIN,upos-sz-302ppio.bilivideo.com
-DOMAIN,upos-sz-302kodo.bilivideo.com
-DOMAIN-WILDCARD,upos-sz-302*.bilivideo.com
-
-# >> Disable YouTube QUIC
-AND,((PROTOCOL,UDP), (DOMAIN-SUFFIX,googlevideo.com))
-
-404: Not Found
++.ad.games.dmm.com
++.bluekai.com
++.fout.jp
++.gmossp-sp.jp
++.i-mobile.co.jp
++.im-apps.net
++.impact-ad.jp
++.ladsp.com
++.microad.co.jp
++.microad.jp
++.socdm.com
++.e.mindbox.ru
++.g.mindbox.ru
++.s.mindbox.ru
+api-js.mindbox.ru
+api-ru.mindbox.cloud
+api-staging.mindbox.ru
+api.mindbox.cloud
+api.mindbox.ru
+sentry.mindbox.ru
+sentry.popmechanic.ru
++.c.sayhi.360.cn
++.fenxi.360.cn
++.fenxi.com
++.lianmeng.360.cn
++.mediav.com
++.mvad.com
++.qhupdate.com
++.s.360.cn
++.s.so.360.cn
++.s.union.360.cn
++.adbkwai.com
++.adkwai.com
++.adukwai.com
++.e.kuaishou.cn
++.e.kuaishou.com
+log-sdk.gifshow.com
+wlog.kuaishou.com
+apilog-web.acfun.cn
+disney.my.sentry.io
++.ad.m.iqiyi.com
++.afp.iqiyi.com
++.c.uaa.iqiyi.com
++.cloudpush.iqiyi.com
++.cupid.iqiyi.com
++.msg.video.qiyi.com
++.msg2.video.qiyi.com
++.policy.video.iqiyi.com
++.ifacelog.iqiyi.com
++.mbdlog.iqiyi.com
+analytics-stage.wildberries.ru
+analytics.wildberries.ru
+marketplace-sentry.wb.ru
+sentry.wb.ru
+web-analytics.wildberries.ru
+ads-gate.wildberries.ru
+ads-media.wildberries.ru
+ads.wildberries.ru
+advert-api.wb.ru
+advert-api-sandbox.wb.ru
+advert-media-api.wb.ru
+advert-api.wildberries.ru
+advert-api-sandbox.wildberries.ru
+advert-media-api.wildberries.ru
+marketing-info.wildberries.ru
++.apple.www.letv.com
++.ark.letv.com
++.dc.letv.com
++.g3.letv.com
++.advertising.adobe.com
++.demdex.net
++.tubemogul.com
++.analytics.facebook.com
++.facebookads.com
++.pixel.facebook.com
++.graph.instagram.com
++.graph-fallback.instagram.com
++.ad.mail.ru
++.ads.viqeo.tv
++.adsadvisor.io
++.alt-ad.mail.ru
++.cxhub.ru
++.myadx.net
++.r.mail.ru
++.radar.imgsmail.ru
++.relap.mail.ru
++.target.my.com
++.top-fwz1.mail.ru
++.trace-flow.ru
++.tracker-api.my.com
++.tracker.my.com
+1l-hit.mail.ru
+1l-hit.vkplay.ru
+ad4.mail.ru
+ads-integration.rustore.ru
+ads.dahlmessenger.com
+ads.icq.com
+ads.rustore.ru
+adsapp.dahlmessenger.com
+adsapp.telega.info
+adsapp.stage.telega.info
+adv.rustore.ru
+alt-r.my.com
+an.mail.ru
+b2.mail.ru
+bs.mail.ru
+click.rustore.ru
+pixel.rustore.ru
+r0.mail.ru
+r0.mradx.net
+r1.mail.ru
+reklama.mail.ru
+rs.mail.ru
+stacks.vk-portal.net
+t.mail.ru
+top-staging.mail.ru
+whiteline.mail.ru
+xray.mail.ru
++.ms.dzen.ru
++.adv.vk.com
++.analytics.vk.com
++.ms.vk.com
++.ms.vk.ru
++.target.vk.ru
++.vk-analytics.ru
+adblogger.vk.com
+adblogger.vk.ru
+ads.vk.com
+ads.vk.ru
+adv.vk.ru
+advk.vk.ru
+analytics.vk.ru
+target.vk.com
++.apptracer.ru
++.metrics.viqeo.tv
+sentry-ng.g.smailru.net
+srch-telemeter10.g.smailru.net
+sentry.dev-my.com
+sentry.dev-my.games
+sentry.rustore.ru
+sentry.viqeo.tv
+stats.dahlmessenger.com
+stats.dev.telega.info
+stats.rustore.ru
+stats.telega.info
++.log.dzen.ru
+stats.vk-portal.net
+browser-intake-datadoghq.com
+o207216.ingest.sentry.io
+o207216.ingest.us.sentry.io
+o33249.ingest.sentry.io
+o33249.ingest.us.sentry.io
+openai.qualtrics.com
++.samsungadhub.com
++.samsungads.com
++.ads.yahoo.com
++.gemini.yahoo.com
++.ysm.yahoo.com
+api-eu.carrotquest.app
+api-eu.carrotquest.io
+api-ru.carrotquest.app
+api-ru.carrotquest.io
+api-secure.carrotquest.app
+api-secure.carrottrack.app
+api.carrotquest.app
+api.carrotquest.io
+api.carrottrack.app
+api.dashly.app
+api.dashlytrack.app
++.ads-api.duolingo.com
++.analytics.vpc.duolingo.com
++.metrics.duolingo.com
+o4504926511693824.ingest.sentry.io
++.ad-cdn.qingting.fm
++.ad-cdn.qtfm.cn
++.ad.qingting.fm
++.ad.qtfm.cn
++.adlaunch.qingting.fm
++.adlaunch.qtfm.cn
+sentry.x5.ru
+ads.x5.ru
+ads.x5media.ru
++.advertising.apple.com
++.api-adservices.apple.com
++.iadsdk.apple.com
++.iad.apple.com
++.qwapi.com
++.ad.cctv.com
++.ad.api.moji.com
++.ads-uo.api.leiniao.com
++.ads-ut.api.leiniao.com
++.ads.api.my7v.com
++.euads-o.api.leiniao.com
++.hwads-t.api.my7v.com
++.testads.api.my7v.com
++.ads-api-o.api.leiniao.com
++.ads-o.res.leiniao.com
++.ads-api-t.my7v.com
++.isms-o.api.my7v.com
+ad.ozone.ru
+adv.ozon.ru
+agency-adv.ozon.ru
+analytics-adv.ozon.ru
+beginners-adv.ozon.ru
+google-analytics-suite.ozon.ru
+loyalnost-adv.ozon.ru
+new-adv.ozon.ru
+prodvizhenie-adv.ozon.ru
+questions-adv.ozon.ru
+xapi.ozon.by
+xapi.ozon.com
+xapi.ozon.com.by
+xapi.ozon.com.kz
+xapi.ozon.kz
+xapi.ozon.ru
+xapi.ozonru.me
+sentry.ozon.ru
++.tdsdk.cpatrk.net
++.adscdn.baidu.com
++.adx.xiaodutv.com
++.afd.baidu.com
++.afdconf.baidu.com
++.baifen.music.baidu.com
++.bzclk.baidu.com
++.cb.baidu.com
++.cbjs.baidu.com
++.cm.baidu.com
++.cpro.baidu.com
++.cpro.baidustatic.com
++.cpu.baidu.com
++.cstm.baidu.com
++.drmcmm.baidu.com
++.duiwai.baidu.com
++.dup.baidustatic.com
++.eclick.baidu.com
++.ecma.bdimg.com
++.ecmb.bdimg.com
++.ecmc.bdimg.com
++.eduad.baidu.com
++.eiv.baidu.com
++.fclick.baidu.com
++.h2tcbox.baidu.com
++.hao123union.baidu.com
++.hm.baidu.com
++.hmma.baidu.com
++.imgstat.baidu.com
++.iwanad.baidu.com
++.miaowu.baidu.com
++.mipcache.bdstatic.com
++.mobads.baidu.com
++.mobads-logs.baidu.com
++.mobads-pre-config.cdn.bcebos.com
++.mountain.zhidao.baidu.com
++.nsclick.baidu.com
++.nsclickvideo.baidu.com
++.pos.baidu.com
++.sclick.baidu.com
++.spcode.baidu.com
++.tcbox.baidu.com
++.ubmcvideo.baidustatic.com
++.union.baidu.com
++.unionimage.baidu.com
++.wangmeng.baidu.com
++.wkctj.baidu.com
++.wm.baidu.com
++.zz.bdstatic.com
++.fclog.baidu.com
++.pimlog.baidu.com
 # Sukka's RulesetReject Domains
 # $ custom_build_script
 # $ skip_dedupe_src enforce some blocking to reduce file size
@@ -1610,77 +1501,137 @@ DOMAIN,serveraddr.service.kugou.com
 IP-CIDR,101.91.140.124/32,no-resolve
 IP-CIDR,101.91.140.224/32,no-resolve
 
-# $ custom_build_script
+# $ meta_title Sukka's Ruleset - Reject And Drop
+# $ meta_description This file This file contains rules for domain should be used with REJECT-DROP policy.
 
-# Commonly used by cloud computing instances as the metadata service
-# Should not be used in the local environment
-# Also, VSCode GitHub Copilot plugin sends telemetry going haywire, at 2 req/s
+DOMAIN-SUFFIX,geo2.adobe.com
+
+# VSCode GitHub Copilot plugin sends telemetry going haywire, at 2 req/s
 # Let's Surge drop the packets to prevent flooding
 # https://github.com/microsoft/vscode-copilot-release/issues/1496#issuecomment-2422464393
-IP-CIDR,169.254.169.254/32,no-resolve
+DOMAIN-SUFFIX,in.applicationinsights.azure.com
 
-# DNS resolved to 0.0.0.0 should not leak to the LAN
-IP-CIDR,0.0.0.0/24
+# Slidepad storming telemetry
+DOMAIN,nom.telemetrydeck.com
 
-# --- AD Block ---
+# Sogou Input storming telemetry
+DOMAIN-SUFFIX,beacon.qq.com
 
-# >> iQiyi
-IP-CIDR,101.227.97.240/32,no-resolve
-IP-CIDR,101.227.200.11/32,no-resolve
-IP-CIDR,101.227.200.28/32,no-resolve
-IP-CIDR,124.192.153.42/32,no-resolve
+# Weixin/Tencent storming telemetry
+DOMAIN-SUFFIX,trace.qq.com
 
-# --- Anti-Hijacking ---
+# Mozilla Firefox Telemetry - You can't really disable it, and it spams a lot
+DOMAIN-SUFFIX,telemetry.mozilla.org
 
-IP-CIDR,39.107.15.115/32,no-resolve
-IP-CIDR,47.89.59.182/32,no-resolve
-IP-CIDR,103.49.209.27/32,no-resolve
-IP-CIDR,123.56.152.96/32,no-resolve
+# Xiaomi Home storming telemetry
+DOMAIN-SUFFIX,tracking.miui.com
+DOMAIN-SUFFIX,tracking.intl.miui.com
+DOMAIN,stat.youpin.mi.com
+DOMAIN-SUFFIX,jpush.cn
+DOMAIN-SUFFIX,jpush.io
+DOMAIN-SUFFIX,getui.net
+DOMAIN-SUFFIX,getui.com
+DOMAIN-SUFFIX,gepush.com
+DOMAIN-SUFFIX,easytomessage.com
 
-# >> ChinaNet
-IP-CIDR,61.160.200.223/32,no-resolve
-IP-CIDR,61.160.200.242/32,no-resolve
-IP-CIDR,61.160.200.252/32,no-resolve
-IP-CIDR,61.174.50.214/32,no-resolve
-IP-CIDR,111.175.220.163/32,no-resolve
-IP-CIDR,111.175.220.164/32,no-resolve
-IP-CIDR,124.232.160.178/32,no-resolve
-IP-CIDR,175.6.223.15/32,no-resolve
-IP-CIDR,183.59.53.237/32,no-resolve
-IP-CIDR,218.93.127.37/32,no-resolve
-IP-CIDR,221.228.17.152/32,no-resolve
-IP-CIDR,221.231.6.79/32,no-resolve
-IP-CIDR,222.186.61.91/32,no-resolve
-IP-CIDR,222.186.61.95/32,no-resolve
-IP-CIDR,222.186.61.96/32,no-resolve
-IP-CIDR,222.186.61.97/32,no-resolve
+# Bilibili
+DOMAIN,dataflow.biliapi.com
+DOMAIN,data.bilibili.com
 
-# >> ChinaUnicom
-IP-CIDR,106.75.231.48/32,no-resolve
-IP-CIDR,119.4.249.166/32,no-resolve
-IP-CIDR,220.196.52.141/32,no-resolve
-IP-CIDR,221.6.4.148/32,no-resolve
-IP-CIDR,221.228.32.13/32,no-resolve
+# Microsoft
+# Storming at 1 per second and spamming log
+DOMAIN-SUFFIX,data.microsoft.com
 
-# >> ChinaMobile
-IP-CIDR,114.247.28.96/32,no-resolve
-IP-CIDR,221.179.131.72/32,no-resolve
-IP-CIDR,221.179.140.145/32,no-resolve
+# Grafana
+# 4 per minute might sounds like not that bad, but it is sorta flooding Surge Dashboard
+DOMAIN,stats.grafana.org
 
-# >> Dr.Peng
-IP-CIDR,10.72.25.0/24,no-resolve
-IP-CIDR,115.182.16.79/32,no-resolve
-IP-CIDR,118.144.88.126/32,no-resolve
-IP-CIDR,118.144.88.215/32,no-resolve
-IP-CIDR,120.76.189.132/32,no-resolve
-IP-CIDR,124.14.21.147/32,no-resolve
-IP-CIDR,124.14.21.151/32,no-resolve
-IP-CIDR,180.166.52.24/32,no-resolve
-IP-CIDR,220.115.251.25/32,no-resolve
-IP-CIDR,222.73.156.235/32,no-resolve
+# Slack
+# 6 requests per minute, per batch, and some batches interval in minutes
+DOMAIN-SUFFIX,slackb.com
 
-# --- Anti-Bogus Domain ---
-# https://github.com/felixonmars/dnsmasq-china-list/blob/master/bogus-nxdomain.china.conf
+# Grammarly Telemetry
+DOMAIN-SUFFIX,gnar.grammarly.com
+DOMAIN-SUFFIX,data.grammarly.com
+DOMAIN-SUFFIX,femetrics.grammarly.io
+DOMAIN-SUFFIX,femetrics.qagr.io
+DOMAIN-SUFFIX,f-log-extension.grammarly.io
+DOMAIN-SUFFIX,f-log-assistant.grammarly.io
+DOMAIN-WILDCARD,f-log*.grammarly.io
+
+# Segment -- Storming
+DOMAIN,api.segment.io
+
+DOMAIN-SUFFIX,undefined
+DOMAIN-SUFFIX,null
+
+# $ meta_title Sukka's Ruleset - Reject No Drop
+# $ meta_description This file This file contains rules for domain should be used with REJECT-NO-DROP policy.
+
+# Block YouTube QUIC -- Surge built-in QUIC blocking
+
+# >> P2P CDN (PCDN)
+DOMAIN-SUFFIX,p2p.qq.com
+DOMAIN-WILDCARD,p2p*.qq.com
+DOMAIN-SUFFIX,p2ptun.qq.com
+DOMAIN-SUFFIX,p2pupdate.gamedl.qq.com
+DOMAIN-SUFFIX,p2pupgrade.gamedl.qq.com
+DOMAIN-SUFFIX,tp2p.kg.qq.com
+DOMAIN-SUFFIX,stun.qqlive.qq.com
+DOMAIN-SUFFIX,kuiniuca.com
+DOMAIN-SUFFIX,onethingpcs.com
+DOMAIN-SUFFIX,p2p.huya.com
+DOMAIN-WILDCARD,p2p-*.douyucdn.cn
+DOMAIN-WILDCARD,p2pchunk-*.douyucdn.cn
+DOMAIN-WILDCARD,dyp2p-*.douyucdn.cn
+DOMAIN-SUFFIX,p2perrorlog.douyucdn.cn
+DOMAIN-WILDCARD,p2plive-*.douyucdn.cn
+# DOMAIN-WILDCARD,p2p*-ws.douyucdn.cn
+DOMAIN-SUFFIX,p2pvod-ws.douyucdn.cn
+DOMAIN-SUFFIX,p2plog.douyucdn.cn
+DOMAIN,stun.douyucdn.cn
+DOMAIN,stun1.douyucdn.cn
+DOMAIN-WILDCARD,stun*.douyucdn.cn
+DOMAIN-SUFFIX,pcdn.yximgs.com
+DOMAIN-KEYWORD,-p2p.pull.yximgs.com
+DOMAIN-KEYWORD,-p2p-v2.pull.yximgs.com
+DOMAIN-SUFFIX,pkoplink.com
+DOMAIN-SUFFIX,saxysec.com
+DOMAIN-SUFFIX,uhabo.com
+DOMAIN-SUFFIX,ietheivaicai.com # 牛链云 PCDN - https://www.niulink.io/
+DOMAIN-SUFFIX,gjfzpt.cn
+DOMAIN-SUFFIX,bsccdn.net
+DOMAIN-SUFFIX,mountaintoys.cn
+DOMAIN-SUFFIX,bvmlt.top
+DOMAIN-SUFFIX,yirujs.com # 江苏云工厂 CDN
+DOMAIN-SUFFIX,p2p.tracker.tv.sohu.com
+
+DOMAIN,qn-cdnfile1pcdn.msstatic.com
+DOMAIN,livewebbs2pcdn.msstatic.com
+
+# Xycdn
+DOMAIN-SUFFIX,xycdn.com
+DOMAIN-SUFFIX,p2cdn.com
+# YunFan
+DOMAIN-SUFFIX,yfp2p.net
+DOMAIN-SUFFIX,yfcdn.net
+DOMAIN-SUFFIX,cdnnodedns.cn
+DOMAIN-SUFFIX,yfcloud.com
+# PPIO Cloud
+DOMAIN-SUFFIX,ppio.cloud
+DOMAIN-SUFFIX,nexusedgeio.com
+# Jiedian Zhijia
+DOMAIN-SUFFIX,szbdyd.com
+DOMAIN-SUFFIX,tianwenca.com
+# Bilibili
+DOMAIN-SUFFIX,mcdn.bilivideo.cn
+DOMAIN-SUFFIX,mcdn.bilivideo.com
+DOMAIN,upos-sz-302ppio.bilivideo.com
+DOMAIN,upos-sz-302kodo.bilivideo.com
+DOMAIN-WILDCARD,upos-sz-302*.bilivideo.com
+
+# >> Disable YouTube QUIC
+AND,((PROTOCOL,UDP), (DOMAIN-SUFFIX,googlevideo.com))
 
 #!name=广告拦截合集-规则
 #!desc=(F)针对部分APP和小程序广告进行拦截，某些APP要清除缓存或者重新安装APP，拦截广告才会生效！可以配置到规则或者插件
@@ -9310,69 +9261,118 @@ js-ad.a.yximgs.com
 .yingt.fun
 .bigcloud.click
 
-# $ meta_title Sukka's Ruleset - Reject And Drop
-# $ meta_description This file This file contains rules for domain should be used with REJECT-DROP policy.
+{
+  "version": 4,
+  "rules": [
+    {
+      "domain_suffix": [
+        "bsccdn.net",
+        "dyp2p-ali.douyucdn.cn",
+        "dyp2p-hw.douyucdn.cn",
+        "edge.mountaintoys.cn",
+        "kuiniuca.com",
+        "mcdn.bilivideo.cn",
+        "mcdn.bilivideo.com",
+        "onethingpcs.com",
+        "p2p-ali.douyucdn.cn",
+        "p2p.huya.com",
+        "p2p.qq.com",
+        "p2pchunk-hw.douyucdn.cn",
+        "p2pchunk-table.douyucdn.cn",
+        "p2pchunk-ws.douyucdn.cn",
+        "p2perrorlog.douyucdn.cn",
+        "p2plive-ali.douyucdn.cn",
+        "p2plive-ws.douyucdn.cn",
+        "p2plog.douyucdn.cn",
+        "p2ptun.qq.com",
+        "p2pupdate.gamedl.qq.com",
+        "p2pupgrade.gamedl.qq.com",
+        "p2pvod-ws.douyucdn.cn",
+        "pcdn.yximgs.com",
+        "pkoplink.com",
+        "saxysec.com",
+        "stun.douyucdn.cn",
+        "stun.hitv.com",
+        "stun1.douyucdn.cn",
+        "szbdyd.com",
+        "uhabo.com",
+        "xycdn.com"
+      ]
+    }
+  ]
+}
 
-DOMAIN-SUFFIX,geo2.adobe.com
+# $ custom_build_script
 
-# VSCode GitHub Copilot plugin sends telemetry going haywire, at 2 req/s
+# Commonly used by cloud computing instances as the metadata service
+# Should not be used in the local environment
+# Also, VSCode GitHub Copilot plugin sends telemetry going haywire, at 2 req/s
 # Let's Surge drop the packets to prevent flooding
 # https://github.com/microsoft/vscode-copilot-release/issues/1496#issuecomment-2422464393
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
+IP-CIDR,169.254.169.254/32,no-resolve
 
-# Slidepad storming telemetry
-DOMAIN,nom.telemetrydeck.com
+# DNS resolved to 0.0.0.0 should not leak to the LAN
+IP-CIDR,0.0.0.0/24
 
-# Sogou Input storming telemetry
-DOMAIN-SUFFIX,beacon.qq.com
+# --- AD Block ---
 
-# Weixin/Tencent storming telemetry
-DOMAIN-SUFFIX,trace.qq.com
+# >> iQiyi
+IP-CIDR,101.227.97.240/32,no-resolve
+IP-CIDR,101.227.200.11/32,no-resolve
+IP-CIDR,101.227.200.28/32,no-resolve
+IP-CIDR,124.192.153.42/32,no-resolve
 
-# Mozilla Firefox Telemetry - You can't really disable it, and it spams a lot
-DOMAIN-SUFFIX,telemetry.mozilla.org
+# --- Anti-Hijacking ---
 
-# Xiaomi Home storming telemetry
-DOMAIN-SUFFIX,tracking.miui.com
-DOMAIN-SUFFIX,tracking.intl.miui.com
-DOMAIN,stat.youpin.mi.com
-DOMAIN-SUFFIX,jpush.cn
-DOMAIN-SUFFIX,jpush.io
-DOMAIN-SUFFIX,getui.net
-DOMAIN-SUFFIX,getui.com
-DOMAIN-SUFFIX,gepush.com
-DOMAIN-SUFFIX,easytomessage.com
+IP-CIDR,39.107.15.115/32,no-resolve
+IP-CIDR,47.89.59.182/32,no-resolve
+IP-CIDR,103.49.209.27/32,no-resolve
+IP-CIDR,123.56.152.96/32,no-resolve
 
-# Bilibili
-DOMAIN,dataflow.biliapi.com
-DOMAIN,data.bilibili.com
+# >> ChinaNet
+IP-CIDR,61.160.200.223/32,no-resolve
+IP-CIDR,61.160.200.242/32,no-resolve
+IP-CIDR,61.160.200.252/32,no-resolve
+IP-CIDR,61.174.50.214/32,no-resolve
+IP-CIDR,111.175.220.163/32,no-resolve
+IP-CIDR,111.175.220.164/32,no-resolve
+IP-CIDR,124.232.160.178/32,no-resolve
+IP-CIDR,175.6.223.15/32,no-resolve
+IP-CIDR,183.59.53.237/32,no-resolve
+IP-CIDR,218.93.127.37/32,no-resolve
+IP-CIDR,221.228.17.152/32,no-resolve
+IP-CIDR,221.231.6.79/32,no-resolve
+IP-CIDR,222.186.61.91/32,no-resolve
+IP-CIDR,222.186.61.95/32,no-resolve
+IP-CIDR,222.186.61.96/32,no-resolve
+IP-CIDR,222.186.61.97/32,no-resolve
 
-# Microsoft
-# Storming at 1 per second and spamming log
-DOMAIN-SUFFIX,data.microsoft.com
+# >> ChinaUnicom
+IP-CIDR,106.75.231.48/32,no-resolve
+IP-CIDR,119.4.249.166/32,no-resolve
+IP-CIDR,220.196.52.141/32,no-resolve
+IP-CIDR,221.6.4.148/32,no-resolve
+IP-CIDR,221.228.32.13/32,no-resolve
 
-# Grafana
-# 4 per minute might sounds like not that bad, but it is sorta flooding Surge Dashboard
-DOMAIN,stats.grafana.org
+# >> ChinaMobile
+IP-CIDR,114.247.28.96/32,no-resolve
+IP-CIDR,221.179.131.72/32,no-resolve
+IP-CIDR,221.179.140.145/32,no-resolve
 
-# Slack
-# 6 requests per minute, per batch, and some batches interval in minutes
-DOMAIN-SUFFIX,slackb.com
+# >> Dr.Peng
+IP-CIDR,10.72.25.0/24,no-resolve
+IP-CIDR,115.182.16.79/32,no-resolve
+IP-CIDR,118.144.88.126/32,no-resolve
+IP-CIDR,118.144.88.215/32,no-resolve
+IP-CIDR,120.76.189.132/32,no-resolve
+IP-CIDR,124.14.21.147/32,no-resolve
+IP-CIDR,124.14.21.151/32,no-resolve
+IP-CIDR,180.166.52.24/32,no-resolve
+IP-CIDR,220.115.251.25/32,no-resolve
+IP-CIDR,222.73.156.235/32,no-resolve
 
-# Grammarly Telemetry
-DOMAIN-SUFFIX,gnar.grammarly.com
-DOMAIN-SUFFIX,data.grammarly.com
-DOMAIN-SUFFIX,femetrics.grammarly.io
-DOMAIN-SUFFIX,femetrics.qagr.io
-DOMAIN-SUFFIX,f-log-extension.grammarly.io
-DOMAIN-SUFFIX,f-log-assistant.grammarly.io
-DOMAIN-WILDCARD,f-log*.grammarly.io
-
-# Segment -- Storming
-DOMAIN,api.segment.io
-
-DOMAIN-SUFFIX,undefined
-DOMAIN-SUFFIX,null
+# --- Anti-Bogus Domain ---
+# https://github.com/felixonmars/dnsmasq-china-list/blob/master/bogus-nxdomain.china.conf
 
 # $ custom_build_script
 
@@ -228290,6 +228290,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "3y1r1wu8qqguznl.hy1jf5i4nkymqfnm3tqqg7u.cyou",
         "3yej.xyz",
         "3ylj411rdn.com",
+        "3zejeiumv6py5ru6fujkcjpfrep8g9e.cfd",
         "4-counter.com",
         "4.7tg1vx2gobjurl9jpn9yb.cyou",
         "4.9orrhu9wxt9qv3fie5txy.cyou",
@@ -228506,6 +228507,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "4eyn3s9wj.com",
         "4f1z98lfk.com",
         "4f2sm1y1ss.com",
+        "4f7xvz4y3kqe6y599.cfd",
         "4f8g9foqwy.com",
         "4fc2d0c0e2.abb030d6a7.com",
         "4fc5b72523.com",
@@ -229221,6 +229223,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "6mh8.com",
         "6mrhrbfqw9.com",
         "6mujth3wgx.com",
+        "6n2443d64.com",
         "6n528aywi9.com",
         "6n5uxtcq1l2ncvr19w44iwhnitu525.cfd",
         "6nwp0r33a71m.app.dev.cardahealth.com",
@@ -233144,6 +233147,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "acc.info.lumxpert.signify.com",
         "acc.marketing.adobedxcusteng.com",
         "accbing.com",
+        "accbzhvqbvyrh.space",
         "accdt.factory.jcrew.com",
         "accededheerrend.cyou",
         "accedelid.com",
@@ -237115,6 +237119,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "advanced.studiocorepilates.com",
         "advancedadblocker.pro",
         "advancedanalytics-websocket-pri-001.hexaglobe.net",
+        "advancedsignal.pro",
         "advancedtechdev.buzz",
         "advancementpains.com",
         "advancing.acams.org",
@@ -237474,6 +237479,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "aeqfjsa.icu",
         "aeqfuyc.com",
         "aeqnvirziyfof.space",
+        "aerategrowth.cfd",
         "aerc.fyxer.com",
         "aerezb.nepamall.com",
         "aerialapps.com",
@@ -238698,6 +238704,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "aiwkfysbjrhxu.website",
         "aiwsdkxqizteg.online",
         "aixcdn.com",
+        "aixczpyxgcbiu.space",
         "aixkmxfejbsvb.online",
         "aixmqgygvui.com",
         "aiyrmwheuqzla.website",
@@ -238887,6 +238894,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "akkieh.yumeyakata.com",
         "akkkfyfcfilfk.site",
         "aklhuzbcqwogt.online",
+        "aklszjjafjjuq.online",
         "aklvbooruyymz.website",
         "akmh074.vip",
         "akmh080.vip",
@@ -238901,6 +238909,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "akovwzgtauqfh.online",
         "akoxwanaydqya.space",
         "akpiug.rarecarat.com",
+        "akpjjfwhzcdhn.space",
         "akplvs.raja.fr",
         "akq.akquinet.com",
         "akr.usesfathom.com",
@@ -239443,6 +239452,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "alngdwetstglj.site",
         "alnhfq9ov4.com",
         "alnkhrhndzofe.online",
+        "alnnagsc.in",
         "alnop.skidznyc.com",
         "alnuingarret.cyou",
         "alo.alohii.com",
@@ -239681,6 +239691,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "amayaresorts.fr",
         "amazersjaunted.cyou",
         "amazing.tagpeak.com",
+        "amazingarch.org",
         "amazingaster.com",
         "amazingcounters.com",
         "amazingentri.stape.dev",
@@ -240522,6 +240533,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "analytics.cibc.com",
         "analytics.cibcrewards.com",
         "analytics.cincopa.com",
+        "analytics.cinecat.eu",
         "analytics.cinematoday.jp",
         "analytics.cirroenergy.com",
         "analytics.cityskydive.nl",
@@ -242257,6 +242269,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "ancznewozw.com",
         "andallthemise.org",
         "andbeyond.media",
+        "andbyfrvlhima.space",
         "andfauna.net",
         "andinelibbard.cyou",
         "andinemacules.com",
@@ -242687,6 +242700,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "aopcoms.aoptec.com",
         "aopikqzneorvp.site",
         "aopp.siderae.com",
+        "aoprnvcldvvhh.website",
         "aoptee.com",
         "aopwtbxzenjva.online",
         "aopytfhhfc.com",
@@ -242766,6 +242780,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "apbvtaxfigjsj.online",
         "apcauf.com",
         "apcdp.apnews.com",
+        "apcfuuedvrbsb.site",
         "apcinfo.motorolasolutions.com",
         "apcinfo.vertexstandard.com",
         "apcoa-park.com",
@@ -247257,6 +247272,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "aukgriffon.click",
         "aukjylvsljien.site",
         "auktrnxlletwx.online",
+        "auletearces.com",
         "aulfto.ecco-verde.fr",
         "aullwp.sportisimo.sk",
         "aumarketing.sedgwick.com",
@@ -247480,6 +247496,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "avhtaapxml.com",
         "avhxlgougslod.space",
         "aviatedmidair.com",
+        "aviatorgragers.cyou",
         "avidnewssource.com",
         "avifwlqraveqt.online",
         "avigatejungle.click",
@@ -247583,6 +247600,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "awarebeam.mobi",
         "awarecatching.com",
         "awareroad.info",
+        "awaretomato.com",
         "awarnlomboy.com",
         "awaruite.fanickel.com",
         "awaybound.com",
@@ -247617,6 +247635,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "awepsljan.com",
         "awept.com",
         "awesome-blocker.com",
+        "awesomemusic.org",
         "awesomeoval.info",
         "awesomeoval.me",
         "awesomeststuff.com",
@@ -249644,6 +249663,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "beautylicieuse.fr",
         "beautylulu.com",
         "beautysolution24.com",
+        "beautyt.shop",
         "beautytemple.fr",
         "beaver.bluebunnypaper.com",
         "beaver.brush.ninja",
@@ -249920,7 +249940,6 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "bento.agoda.com",
         "bentsdiorism.com",
         "bentserversiodine.com",
-        "benxi.info",
         "benytv.nomadeshop.com",
         "benzeinlune.com",
         "benzeinmitts.click",
@@ -250076,6 +250095,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "bestshockers.com",
         "bestshoesboot.com",
         "bestsizeservice.top",
+        "bestspoil.com",
         "bestsportsbra.com",
         "bestsrv.de",
         "bestssrv.com",
@@ -251014,6 +251034,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "biotechsecurer.cyou",
         "bioware.fr",
         "bioxidebattle.click",
+        "bipedizumi.cfd",
         "biphic.com",
         "bipljynseqlc.com",
         "bipog.perfectwhitetee.com",
@@ -251118,6 +251139,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "biv.gazeta.pl",
         "bivekmpbxurgn.online",
         "bivinyltarve.com",
+        "bivjrmontwzny.space",
         "biw65m3cxu3crfuzo.cfd",
         "biwfzaffpksun.online",
         "bixapamfwltkk.space",
@@ -251184,6 +251206,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "bjj.brunocastronutricionista.com.br",
         "bjj02sf4c.com",
         "bjjde.florencebymillsbeauty.com",
+        "bjjipyreqzlnh.website",
         "bjjky.cfd",
         "bjjmzlttzzs.com",
         "bjkfnkedcmxuh.com",
@@ -251209,6 +251232,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "bjqjze.morinfrance.com",
         "bjqnpe.i-office1.net",
         "bjquhxvicujcc.online",
+        "bjqvhmyjsecq.com",
         "bjrfcu.kamera-express.be",
         "bjrfg.julep.com",
         "bjrnhbqgaabez.website",
@@ -251453,6 +251477,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "bliautscarps.com",
         "blibpufwzwesm.site",
         "blibrhhahvgtw.space",
+        "bliertamus.com",
         "bliga.oewabox.at",
         "blightmobbingbewreck.cyou",
         "blightyvinic.click",
@@ -251797,6 +251822,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "bmg8t99nhf.com",
         "bmgiventures.com",
         "bmgzspzuahkgq.online",
+        "bmhopeblziriy.online",
         "bmi.marketing-bmiimaging.com",
         "bmiea.xyz",
         "bmilhgcbajqgj.online",
@@ -251866,6 +251892,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "bmwforum.co",
         "bmwjdcvvlhbrb.space",
         "bmxpsxdqliuhj.space",
+        "bmxveesrzlzyg.online",
         "bmy.hqoohoa.com",
         "bmycupptafr.com",
         "bmyrihf.icu",
@@ -251924,6 +251951,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "bn4sch102110124.wns.windows.com",
         "bn5x.net",
         "bnaezl.hair-gallery.fr",
+        "bnafiipbdgjzc.online",
         "bnakoeekmxmyl.website",
         "bnb-announce.online",
         "bnbagnut.com",
@@ -252071,6 +252099,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "bobcat.snapshooter.io",
         "bobgames-prolister.com",
         "bobgear.fr",
+        "bobkmvckpnjpk.online",
         "boblovable.com",
         "bobo.corp.163.com",
         "bobosrcazjisr.site",
@@ -252261,6 +252290,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "bookan.mithilakhandaker.com",
         "bookbannershop.com",
         "bookbeef.com",
+        "bookbless.com",
         "bookersclar.com",
         "bookersorted.cfd",
         "booking.brianwaldron.net",
@@ -252508,6 +252538,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "boxshows.com",
         "boxtopshankul.com",
         "boxwcr.icu",
+        "boxxxrqonymvd.online",
         "boxycupbearerjot.com",
         "boxypluckunrelated.com",
         "boyaidare.club",
@@ -252690,6 +252721,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "br.shop.bartifier.com",
         "br.sprbl.st",
         "br.uk.beformance.com",
+        "br2fyfg7lzg6i6.cfd",
         "br4fr61y3p.com",
         "br7.beautyrepublicma.com",
         "br930.belarus.caseme.by",
@@ -252914,6 +252946,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "bravo.israelinfo.ru",
         "bravo.israelweather.co.il",
         "bravobusboy.com",
+        "bravoesreds.com",
         "bravospots.com",
         "bravotrk.com",
         "brawlvanity.cfd",
@@ -252999,6 +253032,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "breezyiron.mobi",
         "breezyiron.org",
         "breezyrabbit.com",
+        "breezyspoon.com",
         "breg.fr",
         "bregmaconablebinny.cyou",
         "breirdunclimb.cyou",
@@ -253067,6 +253101,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "bridgetnbe.com",
         "bridgetrack.com",
         "bridlearctic.com",
+        "brief-kitchen.com",
         "briefcase95.com",
         "brieflynimbleignition.com",
         "briefstem.com",
@@ -253079,6 +253114,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "bright-sdk.com",
         "bright.mailstrom.co",
         "brightadnetwork.com",
+        "brightborder.org",
         "brightcloudridge.com",
         "brightcloudvalley.com",
         "brightcoral.biz",
@@ -253640,6 +253676,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "budgetezy.org",
         "budibu.saksfifthavenue.com",
         "budlesstimish.cfd",
+        "budm.shop",
         "budsminepatent.com",
         "budtawney.com",
         "budtimekusso.cfd",
@@ -253804,6 +253841,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "bunnyassetsworn.com",
         "bunnyland.cc",
         "bunth.net",
+        "buntsuplimb.com",
         "bunyaclass.com",
         "bunyan.blueoxmusicfestival.com",
         "buojbmprywppy.site",
@@ -253847,6 +253885,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "burnbubble.com",
         "burnetsasgmt.com",
         "burnetsfigures.com",
+        "burnetsquaeres.click",
         "burnieachango.qpon",
         "burniecrepes.com",
         "burningclock.com",
@@ -254372,6 +254411,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "bzclk.baidu.com",
         "bzcuta.titleboxing.com",
         "bzdehktarahzi.site",
+        "bzdeifawlsewo.website",
         "bzdljwenoqfbw.online",
         "bzdtdagnyiven.space",
         "bzdutznootnvg.website",
@@ -254640,6 +254680,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "c0nmelm3y2.com",
         "c0nt4ct-me.pages.dev",
         "c0p.cepsum.umontreal.ca",
+        "c0udfslov.com",
         "c0xz0b2dy.com",
         "c1-stats.shopifysvc.com",
         "c1.4qx.net",
@@ -254774,6 +254815,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "c83ff46cc3.com",
         "c86cynmn6.ulzzexiu8w5p45jhpuwno.cyou",
         "c8q27tqnaw.com",
+        "c8usy2ixx.com",
         "c8xwor.com",
         "c8y.crazyporn.xxx",
         "c90fe3bfed.com",
@@ -254856,6 +254898,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "cabnnr.com",
         "caboucalamda.com",
         "cabrerapelaez.com",
+        "cabrieunhelms.com",
         "cabstrategy.com",
         "cac.runna.com",
         "cacafly.com",
@@ -255072,6 +255115,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "camelwaterfall.com",
         "cameoedexcuse.com",
         "camep.xyz",
+        "cameralunstripcoated.cfd",
         "camgeil.com",
         "camiocw.com",
         "camiontorques.click",
@@ -255350,6 +255394,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "capablejeans.com",
         "capablekettle.com",
         "capablepotato.com",
+        "capablescarf.me",
         "capablespruer.qpon",
         "capabletonight.com",
         "capaciousdrewreligion.com",
@@ -255975,6 +256020,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "capixpl.xicaralucrativa.com.br",
         "capkkfuiticpo.space",
         "caplights.com",
+        "caplingviridin.cyou",
         "caplvexdhgvbz.website",
         "capmaneleazar.com",
         "capndr.com",
@@ -256515,6 +256561,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "cben1.net",
         "cberj.fellowproducts.com",
         "cbevents.thefriaryleicester.uk",
+        "cbffbkhtzzpqb.website",
         "cbfij.outoftheblue.ai",
         "cbfvq.aloha.com",
         "cbfvr.dumasai.co",
@@ -258359,6 +258406,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "chjoua.badblood.co.kr",
         "chkdm.nadinemerabi.com",
         "chkgdb.trendhim.com",
+        "chknuoweavvnm.website",
         "chkxkacblyyes.site",
         "chl7rysobc3ol6xla.com",
         "chlblhojlbxrt.space",
@@ -258926,6 +258974,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "cl0udh0st1ng.com",
         "cl1npfik45.com",
         "clabberscended.com",
+        "clackedbowieinfulae.cyou",
         "clacksgrudges.qpon",
         "claclasse.fr",
         "clads.cleanup-team.uk",
@@ -259762,6 +259811,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "clothing.human.com.pk",
         "clothing.smartkidz.dk",
         "clothsense.com",
+        "clotsreoil.rest",
         "cloud-based-service.us-south.cf.appdomain.cloud",
         "cloud-log.yy.com",
         "cloud-miner.eu",
@@ -260364,6 +260414,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "coaofvamxybmg.website",
         "coaptedfuzees.cfd",
         "coaqhbgliewbm.space",
+        "coarctlaxly.com",
         "coarse-double.pro",
         "coarse-representative.pro",
         "coastalbloom.xyz",
@@ -260517,6 +260568,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "cohorts.boardenhance.com",
         "cohostnookier.qpon",
         "cohostsguilfat.com",
+        "cohunefocused.cfd",
         "coiffesreal.qpon",
         "coikujte.g-heat.com",
         "coilaetian.com",
@@ -263040,6 +263092,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "coveteddutifulprescribe.com",
         "covettunica.com",
         "covex.it",
+        "covgvlcszbhnv.online",
         "covid19-info.online",
         "covivado.club",
         "coviyr.modafurnishings.co.uk",
@@ -263611,6 +263664,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "credospuppets.rest",
         "credoss.credolegal.com",
         "creeduserbane.com",
+        "creekwillow.com",
         "creenborsht.cfd",
         "creeperoaring.cyou",
         "creeperplotgrove.com",
@@ -263982,6 +264036,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "cschyogh.com",
         "cscript-cdn-irl.abb.com",
         "cscsexam.quantresear.ch",
+        "cscvsajonmfhs.website",
         "csd.kvik.be",
         "csd.kvik.com",
         "csd.kvik.de",
@@ -265090,6 +265145,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "cwicybzyryttv.space",
         "cwifabvze.com",
         "cwimdusmizcma.site",
+        "cwjsqxncdsvni.website",
         "cwlnrlnmalwof.site",
         "cwlrlyxjmctws.online",
         "cwnlia.parfumdo.com",
@@ -265203,6 +265259,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "cyamusmakuk.cfd",
         "cyan92010.com",
         "cyanidewakanda.com",
+        "cyaninrepastspepla.cfd",
         "cyathuselogium.click",
         "cybba.solutions",
         "cybelepipra.com",
@@ -267291,6 +267348,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "d594f004f4.com",
         "d595452bdd.com",
         "d59gpuqareznf.cloudfront.net",
+        "d5b93f5cc6.com",
         "d5c1b32380.com",
         "d5d26b2710.com",
         "d5d3sg85gu7o6.cloudfront.net",
@@ -267817,6 +267875,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "dap.livemint.com",
         "dap.worldota.net",
         "daphnews.com",
+        "dappedsimnel.cfd",
         "dapper.net",
         "dapperdiscussion.com",
         "dapperskyward.cyou",
@@ -274548,6 +274607,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "ddszuecklamvl.space",
         "ddt4all.com",
         "ddtfebcdxicgq.website",
+        "ddtinlixyausy.website",
         "ddush.xyz",
         "ddvbjehruuj5y.cloudfront.net",
         "ddvfoj5yrl2oi.cloudfront.net",
@@ -275611,6 +275671,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "dfsjvdvyejmfs.site",
         "dfsu.vbuuren.nl",
         "dfsvhv88.com",
+        "dftkjodscnspy.space",
         "dfu.federicousuelli.com",
         "dfuhfgpz.swizz.ai",
         "dfuman.kasaideia.com.br",
@@ -275655,6 +275716,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "dgedff.gofivestarpm.com",
         "dgemzi.com",
         "dgfgflod.com",
+        "dgfhbrymojswl.website",
         "dgfrklvgglqkg.site",
         "dgfsajonlckrp.store",
         "dgfwztiezalfv.online",
@@ -276335,6 +276397,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "dinzzqoitqmeo.online",
         "dioaueqgulrdm.site",
         "diocgn.biltorvet.dk",
+        "diolevthmydaz.site",
         "diolsetchesdracma.cyou",
         "diomedia.fr",
         "dionaeapeoplet.com",
@@ -276702,6 +276765,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "djbrsguqvbhmv.space",
         "djbztw.marimekko.com",
         "djcjl.summitatsnoqualmie.com",
+        "djdupymqzephe.com",
         "djelabquercic.com",
         "djeletflauukt.online",
         "djesraoslkxvh.space",
@@ -278621,6 +278685,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "dsqokj.com",
         "dsqpog.com",
         "dsqrig.com",
+        "dsqudcmchyptm.site",
         "dsqvcm.com",
         "dsqwtw.com",
         "dsqxrp.com",
@@ -279195,6 +279260,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "dunesdrawer.cfd",
         "dunesosiery.cfd",
         "dunesrancorssinhs.cyou",
+        "dungolastalk.com",
         "dunkmaterialssurveyed.com",
         "dunlincaban.com",
         "dunnitecandleworths.cyou",
@@ -281826,6 +281892,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "eia.apps.iocnt.de",
         "eiadf.xyz",
         "eiaojxolvjtfe.website",
+        "eictgvbcfiyps.site",
         "eicyds.qoo10.jp",
         "eidersrettory.com",
         "eidmlc.footway.lu",
@@ -284190,6 +284257,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "erutinmos.snagajob.com",
         "eruvjoqnyackpp.com",
         "eruxqubjoayra.website",
+        "ervaiwqvuhby.com",
         "ervaring.theqlounge.nl",
         "ervgyk.nomadgrills.com",
         "ervtdgkyqbsdd.website",
@@ -284300,6 +284368,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "espebwvbducri.space",
         "especiallybeforehand.com",
         "espfwgdkarzwj.space",
+        "espiglebumpy.com",
         "espionagegardenerthicket.com",
         "espleestrick.com",
         "espmp-agfr.net",
@@ -285565,6 +285634,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "ewbaenkiu.com",
         "ewbxjgxq.com",
         "ewch.ewheels.ch",
+        "ewcipwzjnfgoe.website",
         "ewcrmziovfmfm.website",
         "ewd.powermoves.com.au",
         "ewdsiqssjxytx.site",
@@ -285823,6 +285893,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "exmainclcknew.com",
         "exmehozpxtyuu.site",
         "exmeqy.smartbuyglasses.de",
+        "exmuinbfpvyeo.site",
         "exmycalnvqolp.site",
         "exnczzlqxaflb.site",
         "exnjcnevsflrf.space",
@@ -286509,6 +286580,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "fagidsflbophd.site",
         "fagmiethe.com",
         "fagtgb.acorn.com",
+        "fahaehxrtoecx.website",
         "fahim.xn--gesundheit-schnheit-36b.com",
         "fahlmrlbsoyxu.space",
         "fahmta.accountingweb.co.uk",
@@ -287740,6 +287812,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "fgtzs.bugmd.com",
         "fguha.genseebeauty.com",
         "fgujp.whataroom.com",
+        "fgupjlgtehnpp.space",
         "fgvdd.nectarsleep.com",
         "fgvdojkawuyfv.online",
         "fgwgw.429men.com",
@@ -287842,6 +287915,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "fiawmk.empik.com",
         "fiaxirsduhjqs.site",
         "fibberlunacybodier.cyou",
+        "fibbershoutcoxier.cfd",
         "fibcipouxvpsr.space",
         "fibclrdoopiuv.online",
         "fibendlesslydecoction.com",
@@ -288989,6 +289063,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "flamechannel.com",
         "flameordinaryhonours.com",
         "flameshell.com",
+        "flamesquiringagnatic.cyou",
         "flameuncle.com",
         "flamingo.abihome.de",
         "flamingo.podcast.taxi",
@@ -289493,6 +289568,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "focas.jp",
         "focheglyzy.com",
         "focipalaeic.com",
+        "focmngrznddkz.online",
         "foco.achadinhos.n1promos.com.br",
         "foco.atacado.n1promos.com.br",
         "foco.casa.n1promos.com.br",
@@ -289584,6 +289660,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "fom.xxxdottube.com",
         "fomentsbedded.cfd",
         "fomhr.superlash.pl",
+        "fond-appointment.com",
         "fond-obligation.pro",
         "fondleaegipan.shop",
         "fondlehiring.com",
@@ -290443,7 +290520,6 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "franecki.net",
         "franeski.net",
         "franken-analytics.makeup.global",
-        "frankgreenauonline.shop",
         "franklycommission.com",
         "franklyprocesses.com",
         "franko.info",
@@ -291188,6 +291264,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "fuseplatform.net",
         "fusetracking.com",
         "fushtbordels.com",
+        "fusilmbori.click",
         "fusion.bonniertidskrifter.se",
         "fusion.relationshipone.com",
         "fusion.sydsvenskan.se",
@@ -293487,6 +293564,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "ggakoy.winerie.com",
         "ggbimicpnickm.site",
         "ggbond.peaksite.tech",
+        "ggchallengemode.world",
         "ggckg.lovewellness.com",
         "ggcode.2345.com",
         "ggdec.fromourplace.com",
@@ -293965,6 +294043,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "gixto.xyz",
         "giyhub.com",
         "giyidnwx.www.curator.us",
+        "giyvkmoydyeez.space",
         "gizgyjlxqmokh.online",
         "gizoz.snorestop.com",
         "gizqu.mymuddymat.cc",
@@ -294411,6 +294490,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "glxsos.site",
         "glxta.site",
         "glxtest.site",
+        "glyhldvqiaive.online",
         "glymqvvctmdkx.site",
         "glyyfm.hansungmall.net",
         "glz2qv7q4.com",
@@ -295994,6 +296074,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "gosbyfencjhqa.online",
         "gosca.justingredients.us",
         "gose.tbllad.com",
+        "goseekvljaqed.website",
         "goseri-link.mysuki.io",
         "goshare-fleet-ads.s3.ap-southeast-1.amazonaws.com",
         "goshbiopsy.com",
@@ -296065,7 +296146,6 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "gouptc.brtc.co.kr",
         "gourdesmian.click",
         "gourmandise.goupil.ai",
-        "gourmetkitchenhouse.shop",
         "gousy11.top",
         "goutee.top",
         "goutong.baidu.com",
@@ -296333,6 +296413,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "grasshoppergainfulexcavator.com",
         "grassmoss.com",
         "grassrochester.com",
+        "grassviolet.com",
         "grassyridscorita.cyou",
         "gratbxfj.com",
         "grateful-desk.com",
@@ -302861,6 +302942,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "guardsegment.com",
         "guaribasiltstret.cyou",
         "guate.tiendaalasexpress.com",
+        "guavaswitoto.cfd",
         "guayabiprowler.rest",
         "guayabomarshes.cfd",
         "guayabotampoon.rest",
@@ -303405,6 +303487,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "gzasiatech.net",
         "gzastugagqpu.in",
         "gzbcuy.mamarella.com",
+        "gzbdfblqvjuka.site",
         "gzberdhytgbsy.website",
         "gzbivgztyxmdj.site",
         "gzbqxyts.auroramontessori.com",
@@ -303461,6 +303544,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "gzzdf.pulsetv.com",
         "gzzhrzeijtyth.space",
         "gzzknj.beleuchtungdirekt.at",
+        "gzzpetenibvnb.website",
         "h-135-197-255-72.net.mydays.de",
         "h-135-207-10-7.net.mydays.de",
         "h-135-207-103-56.net.mydays.de",
@@ -303568,6 +303652,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "h702886htm.com",
         "h731.icu",
         "h74v6kerf.com",
+        "h76hvyk7zr531h9.rest",
         "h78xb.pw",
         "h7fz84h7m2wmign5.cfd",
         "h7ima6w5k.com",
@@ -304772,6 +304857,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "heredomain.stape.dev",
         "herefwukou.org",
         "heresanothernicemess.com",
+        "herft8xiemep1en8pi7fk86v.rest",
         "heritagebathrooms.fr",
         "herjmttufhptm.online",
         "hermeleidiotry.com",
@@ -306711,6 +306797,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "hsektnmjyvshw.online",
         "hsfbpp.xyz",
         "hsfcuorcijlne.website",
+        "hsfoyfreacgkc.website",
         "hsfsku.guedo-outillage.fr",
         "hsgsdd.hardy-schmitz.de",
         "hshsl.ralphchristian.com",
@@ -306739,6 +306826,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "hsnskx.care",
         "hspbtcxzyhpno.online",
         "hspcbbhhmusop.online",
+        "hspcznzhckviu.space",
         "hspehbhzddotk.online",
         "hspoezeqqxuoh.site",
         "hspqur.happy-size.ch",
@@ -306769,6 +306857,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "hsvrww.plain-me.com",
         "hsvujqpzykstr.site",
         "hsvwvr.icu",
+        "hsvzxikohpter.site",
         "hswfj.cn",
         "hswgqa.jmsc.co.jp",
         "hswxsatk7x.com",
@@ -307381,6 +307470,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "hwkfzf.meinauto.de",
         "hwkj4ohnfekvux664ex.y5etgevy2wkx91.cyou",
         "hwkoro.bolf.cz",
+        "hwkozyzireaod.online",
         "hwkrktxjawvda.space",
         "hwkwmwyz.com",
         "hwkxqzuhlqqin.online",
@@ -308284,6 +308374,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "idlbjpfuyvqll.site",
         "idlecollect.com",
         "idlerelief.com",
+        "idlixku.cyou",
         "idlqzb.puntoscolombia.com",
         "idlrzofsyqujm.space",
         "idm-su.baidu.com",
@@ -308423,6 +308514,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "if.ctimais.com.br",
         "if.idahofitnessfactory.com",
         "ifa.tube8live.com",
+        "ifabpvyydoimk.website",
         "ifacelog.iqiyi.com",
         "ifadnfhgaozlo.store",
         "ifawj9hvvl.com",
@@ -308436,6 +308528,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "ifdmetrics.intoinfinitedata.com",
         "ifdmsntw.www.ancestra.es",
         "ifdnzact.com",
+        "ifdswzuocrimg.online",
         "ifdtm.maglite.com",
         "ifdvlh.cn",
         "ifecksstotter.com",
@@ -308808,6 +308901,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "ikeatriblefixgig.cyou",
         "ikebanascapose.com",
         "ikecwekdmbftc.space",
+        "ikevxbvgyaued.site",
         "ikfe4izuhbyqrw8gi8gcmiut1oi18vj.rest",
         "ikghqz.online-marks.com",
         "ikgqgwyopctjn.site",
@@ -309892,6 +309986,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "imotors.fr",
         "imovel.alliancyimobiliaria.com.br",
         "imovpznxkujbh.space",
+        "imoznjl9k3n1i2ipyum85q7.rest",
         "imp.accesstra.de",
         "imp.clickability.com",
         "imp.datafyhq.com",
@@ -310089,6 +310184,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "inbox-messages.net",
         "inboxdollars.com",
         "inboxtext.com",
+        "inbringazoxy.cyou",
         "inc.gianteagle.com",
         "inc.hightouchshop.com",
         "inc.hopeoficial.com.br",
@@ -310100,6 +310196,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "incenter12.com",
         "incentivegateway.com",
         "incentivemountdisprove.com",
+        "inceptdonn.cyou",
         "inception27.com",
         "incestland.com",
         "inchedriviera.cfd",
@@ -310248,6 +310345,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "inencr.woodhouseclothing.com",
         "ineoocqxztbzj.site",
         "inequation23.com",
+        "inermimudrocksaut.cfd",
         "inestimablereddencloset.com",
         "inetlog.ru",
         "inetoe.xyz",
@@ -311582,6 +311680,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "inkosdodlet.click",
         "inkosstyryl.com",
         "inkrootcurring.click",
+        "inkrootganof.cyou",
         "inkscape.es",
         "inkscape.fr",
         "inktad.com",
@@ -312461,7 +312560,6 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "ios-hack.icu",
         "ios-informationplatform.wps.cn",
         "ios-pclog.3u.com",
-        "ios-privacy.com",
         "ios.asktagapp.com",
         "ios.bugly.tencent.com",
         "ios04-9.net.mydays.de",
@@ -312770,6 +312868,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "irkqs.mypure.co.uk",
         "irksomegrateindustrious.com",
         "irksomereplica.com",
+        "irlmgdkzdxpeb.site",
         "irmegmmxxbvll.site",
         "irmrhj.greenkub.fr",
         "irmsolutions.choicepoint.com",
@@ -312962,6 +313061,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "istipaumophy.com",
         "istjmvigsaaij.online",
         "istlnkbn.com",
+        "istnqoiknqift.website",
         "istockbargains.com",
         "istreamsche.com",
         "isudcj.theathletesfoot.co.nz",
@@ -312976,6 +313076,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "isyaux.dr-4ten.com",
         "isycmwwmqtylt.space",
         "isyfhktqiiccy.site",
+        "isyfwpefbaluq.online",
         "isygrmnmxmvfb.site",
         "isypmogfhabmp.space",
         "iszbxqps.com",
@@ -313018,6 +313119,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "itemxemtdepzp.space",
         "iterable.convoy.com",
         "iterateparchy.com",
+        "iterwainer.com",
         "itewid.topp-kreativ.de",
         "itfarm.com",
         "itfkmn.terez.com",
@@ -313247,6 +313349,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "ivoxxof14cg1zx.cfd",
         "ivpnxhqsbbuabi.com",
         "ivpvb.sunriverhoney.com",
+        "ivqehysxjsmxt.website",
         "ivqoc.eatzeats.com",
         "ivqtrjt.cn",
         "ivrnfvlcgubm.www.cefirates.com",
@@ -313747,6 +313850,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "jashz.crateandbarrel.com",
         "jasim.luxurydor.com",
         "jasjas.xyz",
+        "jask.powerforxes.shop",
         "jaskhuczzexoh.site",
         "jasmin-cams-live.com",
         "jasmine33.top",
@@ -313792,6 +313896,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "jawyabhdlbtub.space",
         "jay.brauerei-egg.at",
         "jay.howivscode.com",
+        "jaybirdcalean.com",
         "jaydpfcoftijl.space",
         "jayeshjailorsmailer.cfd",
         "jaygeefarmost.rest",
@@ -314311,6 +314416,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "jfjypahszciyg.site",
         "jfkafbywbcgqh.space",
         "jfkevitl.neuroflash.com",
+        "jflautbxqkiiw.site",
         "jfljazeimhaqv.space",
         "jfljl.crm.limo",
         "jfllppccauvpj.online",
@@ -315428,6 +315534,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "jqosn.lignosus.com",
         "jqotodaitejqb.site",
         "jqpaisehvpnvp.website",
+        "jqpoqaeqmloqj.online",
         "jqpsi.evinature.com",
         "jqpsqyjyptbjq.online",
         "jqrgweazndruf.online",
@@ -315834,6 +315941,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "jtyutq.chaussures.fr",
         "jtzqhxtutqzfze.com",
         "jtzrhflqbnbal.website",
+        "jtzrlkngfcxwi.website",
         "jtzyk9iypb.com",
         "ju.bo1iyp73z387o91neu29u.cyou",
         "ju.jusantossc.com.br",
@@ -316216,6 +316324,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "jxiqoaszcfxve.website",
         "jxiwdw.ufret.jp",
         "jxjlbgxxov.com",
+        "jxkfjhudlupxf.website",
         "jxliu.com",
         "jxljlmikdnsfb.store",
         "jxloluxdvnmet.online",
@@ -316383,6 +316492,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "jzyygl.com",
         "jzzdsu.piscineshop.com",
         "k-pilot.kariyer.net",
+        "k-tozluxury.shop",
         "k.brandalley.be",
         "k.brandalley.co.nl",
         "k.brandalley.de",
@@ -316492,6 +316602,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "k6liyt4p7r7bcv95c.rest",
         "k6p5kaelz.com",
         "k6r.net",
+        "k6tqhl4zn291qoo5.rest",
         "k7.karbilyazilim.com",
         "k7.kleine-abtei.de",
         "k77v.net",
@@ -317029,6 +317140,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "kee.e1brxg23xloe7kbm9eqy7qhj.cyou",
         "kee7l5zj.xyz",
         "keelhaulably.com",
+        "keelsgashedcruller.cyou",
         "keelsongluing.cyou",
         "keen-eyed.dotabuff.com",
         "keenalto.com",
@@ -317036,6 +317148,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "keennight.com",
         "keenporch.org",
         "keenquill.com",
+        "keenriver.me",
         "keentiedknives.com",
         "keenyarn.com",
         "keep.ricomoda.com",
@@ -318062,6 +318175,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "kmxngwoqxvtus.space",
         "kmxqvosunyydo.space",
         "kmxta.femsense.com",
+        "kmyatkavh.in",
         "kmyiubbv.xyz",
         "kmyjxljwefpjr.space",
         "kmywgrkwlnsga.website",
@@ -318421,6 +318535,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "kpjxzrynvrkkd.online",
         "kpkhqxvshdozq.online",
         "kpkqvqjvypgog.site",
+        "kpkvykugexfwa.space",
         "kplsju.swimmy.es",
         "kplusd.far.ru",
         "kpmka.highereducationshopping.com",
@@ -318862,6 +318977,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "kugqq.fillingpieces.com",
         "kugqwiarq.in",
         "kuhdi.com",
+        "kuichuamultani.cyou",
         "kuifc.altrx.com",
         "kuikdelivery.com",
         "kuiniuca.com",
@@ -318908,6 +319024,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "kurtasdemarch.com",
         "kurwwodzi.in",
         "kurxabjwulu.in",
+        "kusdlnmxxmgxi.space",
         "kusikowski.sbs",
         "kusjw4wqj.com",
         "kussens.stoov.com",
@@ -319203,6 +319320,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "kz4uwomq4jnu6h.cfd",
         "kzaawga.icu",
         "kzagvdulumvgl.site",
+        "kzahcasbveeyf.online",
         "kzassaht.fit1.gr",
         "kzbmqhucftjkg.space",
         "kzchyhr.cn",
@@ -320250,6 +320368,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "lcrebbqmvlbtno.com",
         "lcrft.comercialdelsol.com.do",
         "lcrimedxoyhgy.space",
+        "lcruymmwjdab.com",
         "lcs.leukcadeaushop.nl",
         "lcs.lisca.de",
         "lcs.lisca.si",
@@ -320847,6 +320966,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "levelbash.com",
         "levelborrowingo.com",
         "levelsteelwhite.com",
+        "levelupstore.xyz",
         "leveredherbier.cfd",
         "levererrevuist.com",
         "leveropacous.com",
@@ -320862,6 +320982,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "levitydinerdowny.com",
         "levityimproviseoasis.com",
         "levitytape.com",
+        "levopokom.com",
         "levpbkiixdmrq.online",
         "levxyipnritcw.website",
         "lewd.ws",
@@ -322736,6 +322857,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "lkhmlx.icu",
         "lkhpb.marciano.com",
         "lkhrtf.beveragefactory.com",
+        "lkhudlatbxulm.online",
         "lkhzv.shethrive.co",
         "lkickunc.in",
         "lkigekxdsgzkz.online",
@@ -322851,6 +322973,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "lllsg.whateverworks.com",
         "llmb.cn",
         "llmometrics.b-cdn.net",
+        "llmretdshusxm.site",
         "llmyzj.studiosport.fr",
         "llntrack.messe-duesseldorf.de",
         "llog.pl",
@@ -331739,6 +331862,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "lsdqpgmlyalfh.website",
         "lsfcutijcptpd.site",
         "lsfkadmo.com",
+        "lsfskqpjzosis.space",
         "lsgrpe.rodeodrive.co.jp",
         "lshovs.matrizauto.pt",
         "lshuaibin.cn",
@@ -333383,6 +333507,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "manivaemeus.com",
         "maniwhfgcqfvz.site",
         "manksdmejidwv.website",
+        "manlesssonderspetre.cfd",
         "manlikesubcell.qpon",
         "manlungkey.com",
         "mannersportalchart.com",
@@ -333444,7 +333569,6 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "mapi.juniorneves.com.br",
         "mapi.m.jd.com",
         "mapixl.com",
-        "maple-quill.nova-echo-cdn-34.workers.dev",
         "maplecoral.com",
         "mapp.biryanibykilo.com",
         "mapp.ewm.co.uk",
@@ -337049,6 +337173,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "mdpgfdkwwkfbr.website",
         "mdqhyxe.cn",
         "mdqpkdne.xyz",
+        "mdqvsldvuganw.website",
         "mdroadmmbxrlj.space",
         "mdrpy.citychic.co.nz",
         "mds.ricoh-europe.com",
@@ -342003,6 +342128,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "mgixgn.wittchen.com",
         "mgkjakbwzcrla.online",
         "mgky6yjwq.com",
+        "mgl4yuoj4htpkz.cfd",
         "mgladthereisso.com",
         "mgmsedcduudbx.space",
         "mgn.ebis.xn--olsz5f0ufw02b.net",
@@ -342751,6 +342877,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "mkhoj.com",
         "mkhwux.bestwestern.de",
         "mkhxhr.kint.kr",
+        "mkijisxzinim.in",
         "mkizaramrabd.in",
         "mkjixdks.my-cph.com",
         "mkjixdks.pulsnyt.dk",
@@ -342975,6 +343102,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "mlntracker.com",
         "mlnw.oorlogsmuseum.nl",
         "mlnxslqeaiano.online",
+        "mlobnfdaobxja.site",
         "mlobzaakifapu.website",
         "mlog.aipai.com",
         "mlog.appguard.co.kr",
@@ -343419,6 +343547,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "modern-crew.com",
         "modern-oven.com",
         "modern.watson.data.microsoft.com.akadns.net",
+        "moderndish.me",
         "modernjingleshoes.com",
         "modernmoth.com",
         "modescrips.info",
@@ -343744,6 +343873,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "moonads.net",
         "mooncrustpizza.com",
         "moondust.moonshinestory.com",
+        "moonfeeling.com",
         "moonicorn.network",
         "moonlighthathel.org",
         "moonoafy.net",
@@ -343862,6 +343992,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "mortimersocalledvolume.com",
         "mortypush.com",
         "morularkubera.com",
+        "moryeadlfyifm.website",
         "mos.charge24.de",
         "mos.charge24.fr",
         "mos.charge24.nl",
@@ -343907,6 +344038,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "moth.artsmia.org",
         "moth.jkundp.at",
         "moth.underscoretw.com",
+        "mothdesert.com",
         "motherlyglad.com",
         "motherlynative.com",
         "motion.inmotionmktg.com",
@@ -344009,6 +344141,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "movvx.accunit.cfd",
         "mowayazmagacp.space",
         "mowcoordinateegypt.com",
+        "mowell.tech",
         "mowgoats.com",
         "mowvra.idlookmall.com",
         "moxiaoqihuoguo.com",
@@ -344266,6 +344399,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "mrnab.ringconcierge.com",
         "mrnbb.maxineswim.com",
         "mrnrsyjynzity.space",
+        "mrnvpucnrmezd.space",
         "mrnwvcgjbpufg.online",
         "mrojeihalqsyl.online",
         "mropd.lussocloud.com",
@@ -344941,6 +345075,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "musculaation.fr",
         "muse.originalculprit.co.uk",
         "muse.originalculprit.com",
+        "musefulbatterspoetics.cfd",
         "muserydauner.com",
         "museumbodyguardappear.com",
         "museumoff.com",
@@ -346184,6 +346319,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "navi28.ru",
         "navi3.com",
         "navi30.com",
+        "navi30.ru",
         "navi33.com",
         "navi35.com",
         "navi36.com",
@@ -346466,6 +346602,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "ndbgngx6m.com",
         "ndbgpajoibiqf.space",
         "ndcertainlywhen.com",
+        "ndcgajcbdydzo.online",
         "ndct-data.video.iqiyi.com",
         "ndcyoghbozx.com",
         "ndcywq.ullapopken.fr",
@@ -346492,6 +346629,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "ndhygbvffecvj.site",
         "ndi.nuance.com",
         "ndifzhemlnlop.space",
+        "ndigcieazhcry.site",
         "ndjambo.com",
         "ndjosf.weareknitters.de",
         "ndkdobohmlqxw.website",
@@ -347612,6 +347750,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "niavz.monstersteamer.net",
         "nibaz.com",
         "niblewren.co",
+        "niblickquassinaspirin.cyou",
         "nicatethebene.info",
         "nice.theperryai.com",
         "nice.tranny.one",
@@ -348266,6 +348405,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "nnvx.cn",
         "nnxpgn.b-loan.jp",
         "nnyebjaqiuiws.site",
+        "nnysayhnidgoi.site",
         "nnzoub.vauzen.com",
         "nnztjoistgdfv.site",
         "no-go.experian.com",
@@ -348305,6 +348445,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "nocdncnjaujhd.site",
         "nocencealima.com",
         "nocivedugongs.com",
+        "nockingesprise.cfd",
         "noctisunlap.shop",
         "nocvob.yellohvillage.fr",
         "nod.caracda.de",
@@ -348386,6 +348527,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "nomeusworkers.com",
         "nominatedefendant.com",
         "nomismagell.rest",
+        "nomismamohabat.com",
         "nomnom.maaltijdservice.nl",
         "nomorewarnow.com",
         "nomornaling.com",
@@ -348419,6 +348561,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "nonsuchwaywode.rest",
         "nonusy.top",
         "noodle.backmarket.io",
+        "noofdzowlfwit.online",
         "nookcommunication.com",
         "nookentangledirectness.com",
         "noolt.com",
@@ -348594,6 +348737,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "nouvelles247.com",
         "nov.noventiz.de",
         "nova-assets.xyz",
+        "nova-echo-cdn-34.workers.dev",
         "nova.devicol.com",
         "nova.dice.net",
         "nova.eltsunamidemiguel.com",
@@ -348613,6 +348757,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "novaonads.com",
         "novaonx.com",
         "novaseekers.com",
+        "novatorrubrailrebs.cfd",
         "novazen.net",
         "novedades.telecomfibercorp.com.ar",
         "novel-inevitable.com",
@@ -348795,6 +348940,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "nqacsh.odense24.dk",
         "nqacsh.vejle24.dk",
         "nqacsh.viborg24.dk",
+        "nqanzwfrenvjw.online",
         "nqcbgz.cocopanda.se",
         "nqcrm.peacocks.co.uk",
         "nqddcruxvklfa.site",
@@ -348836,6 +348982,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "nqthdvvtqqkqb.space",
         "nqujxpsgreztv.online",
         "nqumc.webinopoly.com",
+        "nqvjicowwihub.space",
         "nqvpvohgnfjie.online",
         "nqvvj51j21fe8g7ciq.cfd",
         "nqwgvk.cn",
@@ -350246,6 +350393,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "obvvk.diyanu.com",
         "obvwkowzhjssz.website",
         "obvxzetahosml.online",
+        "obwahgankgfo.in",
         "obwaopxfnxfdw.space",
         "obwguczcik.com",
         "obwjugohllr.in",
@@ -350433,6 +350581,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "oddball-fat.pro",
         "oddballmastageacidize.cfd",
         "oddballreference.pro",
+        "oddlegspiupiu.com",
         "oddlysicklyaccurate.com",
         "oddlystudent.com",
         "odds.vebo.xyz",
@@ -350476,6 +350625,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "odologyelicit.com",
         "odonatezinnias.rest",
         "odoo.nalios.com",
+        "odorfulapheses.com",
         "odourcowspeculation.com",
         "odourtaste.com",
         "odoxejocyekiu.space",
@@ -350811,6 +350961,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "ogqidezwkvnkc.space",
         "ogqlccnoxzvum.space",
         "ogqospcu.in",
+        "ogqvnmguxjwdx.website",
         "ogreishproach.cfd",
         "ogrhbjyjvdbct.online",
         "ogscis.vitacup.com",
@@ -351346,6 +351497,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "olxcupaq.skanoskin.com",
         "olxoltkiwam.in",
         "olyglxgjaihwj.space",
+        "olykoeklarkers.com",
         "olympiccartway.cyou",
         "olympicsclassified.com",
         "olymptrade-qid.com",
@@ -352121,6 +352273,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "onnnn.vievebeauty.com",
         "onnvrqvfypppn.site",
         "onoczljtuas.com",
+        "onolylhxavtxr.online",
         "onotkjty.com",
         "onoztg.ultimate-guitar.com",
         "onpaslsre.in",
@@ -353701,6 +353854,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "oxygenopposed.com",
         "oxyopiacactoid.cfd",
         "oxyopytidings.com",
+        "oxysaltobelial.com",
         "oxysijnvkoujm.space",
         "oxysomeramps.cyou",
         "oxystc.com",
@@ -353713,6 +353867,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "oybvbqopbbmpm.space",
         "oydhgg.sekokan-navi.jp",
         "oyecilgvdeazh.online",
+        "oyekjskrlapfl.website",
         "oyeletmalted.rest",
         "oyeuljbxouvlm.site",
         "oyfnkle.cn",
@@ -354730,6 +354885,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "parrot.kijimea.it",
         "parrot.lovably.com",
         "parrotbriber.cfd",
+        "parrotflame.com",
         "parrotforest.biz",
         "parrotforest.info",
         "parrotforest.me",
@@ -355390,6 +355546,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "paslsa.com",
         "pasmxvwefblow.website",
         "passatazinger.cfd",
+        "passedbridely.rest",
         "passedsaguaro.com",
         "passengercomprehend.com",
         "passeura.com",
@@ -356629,6 +356786,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "pheoxwmkipkrk.site",
         "phewcutlet.com",
         "phewsugary.com",
+        "phewwhumps.cyou",
         "phezh.xsuit.com",
         "phfmm.sundeapparel.com",
         "phfqumvi.xyz",
@@ -356795,6 +356953,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "phvylw.beurer-shop.de",
         "phwcpbuhrfheb.online",
         "phwotggaflpdv.online",
+        "phwteqsxigbic.space",
         "phxbjgnhrqbuc.website",
         "phygtaabqusoq.site",
         "phylaemurinus.cyou",
@@ -357306,6 +357465,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "pixel.biano.ro",
         "pixel.bilinmedia.net",
         "pixel.blivenyc.com",
+        "pixel.blokid.com",
         "pixel.bridge.dooca.store",
         "pixel.bullion.media",
         "pixel.byspotify.com",
@@ -357752,6 +357912,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "planet7links.com",
         "planetactive.com",
         "planetarium-planet.com",
+        "planetisland.biz",
         "planetside2.fr",
         "plangorveering.com",
         "planharnesssuperintendent.com",
@@ -358171,6 +358332,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "pltamaxr.com",
         "plteiytxbgeyx.online",
         "pltmsckbnlloy.website",
+        "pltqqfjqsizaj.website",
         "pltraffic8.com",
         "plucheavennel.com",
         "pluckstot.com",
@@ -358929,6 +359091,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "potslascivious.com",
         "potsypardine.qpon",
         "pottagegobony.cyou",
+        "pottedresilephloxin.cfd",
         "potterimportengineering.com",
         "pottierrachis.com",
         "pottylife.com",
@@ -359013,6 +359176,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "ppb.pwpphotobooth.com",
         "ppbbhvizrkryo.website",
         "ppbeafdfzfxzr.site",
+        "ppbjwxbhgnlyi.online",
         "ppcent.org",
         "ppcmate.com",
         "ppcnt.pro",
@@ -359547,6 +359711,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "prideproms.com",
         "prideschecks.click",
         "pridingspaes.com",
+        "prieflatmanpurlin.cfd",
         "prieglaiket.click",
         "priestsuede.click",
         "priggedemim.com",
@@ -359944,6 +360109,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "procollecting.com",
         "procroanalytics.com",
         "proctoralamo.qpon",
+        "proctorswipe.click",
         "procuratorcauldron.com",
         "procurement.cipscomms.org",
         "prod-analytics.royal.drmgms.com",
@@ -362019,6 +362185,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "qcs6kxekav.com",
         "qcsjqchatmwpj.space",
         "qcsvxobneexyu.site",
+        "qctcqajzfygc.com",
         "qctcu.com",
         "qctjfywk.bestpetfoods.nl",
         "qctop.com",
@@ -362531,6 +362698,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "qkg7yplpfo.com",
         "qkgoahutyimrf.site",
         "qkhhjm.autoscout24.nl",
+        "qkhjkrloaamgb.site",
         "qkhzywaerirtk.online",
         "qkinm.be-clinical.com",
         "qkitfp.voyage-prive.es",
@@ -363063,6 +363231,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "qrmozsc.icu",
         "qrmzxgkbtetaa.online",
         "qrnjezhqzokqz.website",
+        "qrnoxigommwfk.space",
         "qrnzi.solawave.co",
         "qrohlk.findomestic.it",
         "qrojg.nakedsundays.com",
@@ -363185,6 +363354,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "qsseunyggnlic.site",
         "qssjr.farmrio.com",
         "qsskp.legalinjuryadvocates.com",
+        "qssvinabgalzz.space",
         "qstmn.getevo.ai",
         "qstzar.cn",
         "qsuhnxxdlrcoq.space",
@@ -363193,6 +363363,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "qswdme.modnakiecka.pl",
         "qsxmlczgojkfr.space",
         "qszcdmiwrcxrk.com",
+        "qszhjnugcayie.space",
         "qt002x.corp.youdao.com",
         "qt4ltiscl1.net.mydays.de",
         "qt4wieces3.com",
@@ -363399,6 +363570,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "qugedj.paprika-shopping.nl",
         "qugkzc.babyonlinewholesale.com",
         "quhdnr.musiciansfriend.com",
+        "quhmyyvtytsxl.website",
         "quhmzpwehvvkm.space",
         "quibavianhabits.cyou",
         "quick.openapp.link",
@@ -365209,6 +365381,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "redwudsabana.com",
         "reeareuvukmvo.online",
         "reebr.com",
+        "reechopathan.com",
         "reedbusiness.com",
         "reedilyhynd.com",
         "reedsalmonritual.com",
@@ -365226,6 +365399,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "reelectknelled.click",
         "reemilsie.com",
         "reengelinn.cfd",
+        "reenwhaler.com",
         "reeokx.reima.com",
         "reerac.resume.io",
         "reerectnastily.rest",
@@ -365616,6 +365790,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "reminderannual2reward.com",
         "reminews.com",
         "remintrex.com",
+        "remipedlerwa.cfd",
         "remissapricothomey.com",
         "remissnecessaryunderneath.com",
         "remixbistro.com",
@@ -365696,6 +365871,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "rep.lebes.com.br",
         "rep.reptileshouse.it",
         "rep.smartrentpro.com",
+        "repacksgallops.com",
         "repairwhitlow.qpon",
         "repantalsedighters.com",
         "repdata.12newsnow.com",
@@ -366437,6 +366613,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "rftxmwcivenzn.space",
         "rfugjeqobps.com",
         "rfuubhrqyczir.online",
+        "rfuyzmzziyqnn.website",
         "rfvbcdnoeffxv.online",
         "rfvgcross.com",
         "rfvhxb5.com",
@@ -366653,6 +366830,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "rhvdupzwgazwr.online",
         "rhvlk.trinaturk.com",
         "rhvnpgtxlnlmg.online",
+        "rhwilclwgjqsd.online",
         "rhwvvl.andrewmarc.com",
         "rhxdsplm.com",
         "rhxkij.vstyle.vn",
@@ -367238,6 +367416,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "rnmth.sofreshy.se",
         "rnmvycnfkeinl.website",
         "rnnes.morice.shop",
+        "rnnknjkpwjhkv.website",
         "rnnsfngtyhqrl.space",
         "rnnstu.rentbeforeowning.com",
         "rnofuxgaz.com",
@@ -369455,6 +369634,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "ryd626moj.com",
         "ryddiuaiixndo.site",
         "rydfigwxabdxb.site",
+        "rydhrofswdykg.online",
         "rydizyiknpzru.website",
         "rydmw.heydude.com.au",
         "rydresa.info",
@@ -371799,6 +371979,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "sarcelhumuses.cfd",
         "sarcpsaphjsow.space",
         "sardineoctoberconnecting.com",
+        "sarlykghatti.com",
         "sarmentazoticchaetal.cyou",
         "sarongand.com",
         "sarrowgrivois.com",
@@ -372010,6 +372191,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "sbnwjf.marymaxim.ca",
         "sbnzquokfqcre.online",
         "sbocncioyllgz.online",
+        "sbolajrhszpoc.website",
         "sbpb1.chuiyue.com",
         "sbpb1.qulishi.com",
         "sbpiu.prospectingondemand.com",
@@ -372201,6 +372383,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "scancemontes.com",
         "scannapp.xyz",
         "scanner-link.covve.com",
+        "scanoe.info",
         "scanscout.com",
         "scapingwaggle.cfd",
         "scapoidcarlins.cfd",
@@ -372946,6 +373129,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "seastaracedy.qpon",
         "seat.euroshop.com.pe",
         "seaterangrily.cyou",
+        "seatprzwvaxqr.website",
         "seatslaurelblemish.com",
         "seatsmoke.com",
         "seaweedfs.org",
@@ -373856,6 +374040,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "semicolonairborne.com",
         "semicolondriverelevated.com",
         "semicticken.com",
+        "seminar87.com",
         "seminarycentral.org",
         "semipedyese.cfd",
         "semlimites.a2baceleradora.com",
@@ -381890,6 +382075,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "sgwhvw.alura.com.br",
         "sgwqoz.toddsnyder.com",
         "sgwscuhzsqgey.online",
+        "sgxbfuzwvflqf.space",
         "sgxtma.lifedna.com",
         "sgynd.apartmentinsiders.com",
         "sh-qiruizx.com",
@@ -382233,6 +382419,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "shinyalto.pro",
         "shinybanjo.pro",
         "shinybirdwhispered.com",
+        "shinybook.mobi",
         "shinypond.com",
         "shinysail.com",
         "shinyspice.com",
@@ -382790,6 +382977,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "sillinessshoplifting.com",
         "sillinesswoollen.com",
         "sillorangesladen.com",
+        "sillyfluoran.click",
         "sillyscrew.com",
         "silvanhexaped.cyou",
         "silver-assets.online",
@@ -388919,6 +389107,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "smosh.fr",
         "smotheroxidesafety.com",
         "smoulderallowingcommonplace.com",
+        "smousepulsersstrake.cfd",
         "smouseveiners.cfd",
         "smowtion.com",
         "smoykkiasmybo.space",
@@ -403665,7 +403854,6 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "stage.service.tiresplus.com",
         "stage2.apps.iocnt.de",
         "stage2.lebull.pl",
-        "stage3sale.online",
         "stage5.net.mydays.de",
         "stageapplink.reki.tv",
         "stagelink.lola.com",
@@ -407082,6 +407270,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "starkgame.zijieapi.com",
         "starkscale.com",
         "starkyroamer.qpon",
+        "starletatheize.com",
         "starman-jack.fathomdns.com",
         "starman-new.fathomdns.com",
         "starman.fathomdns.com",
@@ -410459,6 +410648,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "stit.buenaonda-holidays.com",
         "stitches08.com",
         "stiwa.test.de",
+        "stjkcxsematcz.online",
         "stjmnallynran.online",
         "stjoe.psjhealth.org",
         "stk.alpharefinery.com",
@@ -411098,6 +411288,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "strollthrillingmeltdown.com",
         "strom.bergenbatteri.no",
         "strom.plusstrom.de",
+        "stronganise.me",
         "strongcunninginterpretation.com",
         "strongercity.com",
         "strongersidenotemalicious.com",
@@ -411304,6 +411495,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "su4wxsrtku.com",
         "su6t2a0v1cbj6fu8o2cjdo1dx0oxdm6kgl6f7zdjxt6aqxjlwrt7cu2r5g2d.me",
         "suadas.gosuada.com.br",
+        "suaejuqbhejhw.online",
         "suamhsrqfuqle.website",
         "suao-defender.pro",
         "suavecitoo.org",
@@ -411975,6 +412167,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "surveypass.com",
         "surveyrengue.cfd",
         "surveys.executiveboard.com",
+        "surveysnetsman.click",
         "surveywall-api.survata.com",
         "survicate.com",
         "survivalcatsupply.com",
@@ -412147,6 +412340,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "svmap603.xyz",
         "svmarketing.destinationtoronto.com",
         "svmfpwebpfiwn.website",
+        "svmftl1t.xyz",
         "svmjnmmvxntru.site",
         "svmkassokmzkf.online",
         "svmpj.bugmd.com",
@@ -412902,6 +413096,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "sylviagreen.club",
         "sylxisys.com",
         "symantec.ecs.arrow.com",
+        "symbolsexplat.cfd",
         "symbolultrasound.com",
         "symlxpywzghrn.space",
         "symmdpxeplqou.space",
@@ -416937,7 +417132,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "tesixwsypxacc.online",
         "tesla-fortytwo.landing.ni.com",
         "teslacar.io",
-        "teslalnc.org",
+        "teslax2claim.org",
         "tesmgbltszyxb.online",
         "tesseraunpiece.com",
         "test-ad.lucia-c.com",
@@ -417173,6 +417368,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "tevnz.pamcakespancakes.com",
         "tevzas.autoscout24.fr",
         "tewbraatobuan.site",
+        "tewhwj7745futl2tele7yfqoo4.cfd",
         "tewisg.monster.fi",
         "tewtergosport.cyou",
         "tewxda71.secure.ne.jp",
@@ -418096,6 +418292,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "tinytendency.com",
         "tionkghwvsomc.space",
         "tiotezbvkfggq.space",
+        "tiozg2jyhbhlz949r86mnek.rest",
         "tiozgrrarbzlg.website",
         "tioztp.unisportstore.nl",
         "tip-leisusports.com",
@@ -418184,6 +418381,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "tivan.naver.com",
         "tivipdd.buscamed.com",
         "tivixv.nutribullet.com",
+        "tivoikvhmytxk.space",
         "tivwrlyzroqve.site",
         "tivwrr.everglades-edu.info",
         "tiw.meublezvous.com",
@@ -419168,6 +419366,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "todeye.rfshop.com.au",
         "todeye.southernhomes.com.au",
         "todeye2.saqualityhomeimprovements.com.au",
+        "todidaefeyerjointer.cyou",
         "todiesknacks.com",
         "todopick.com",
         "todor1.net.mydays.de",
@@ -419204,6 +419403,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "toijr.xyz",
         "toiletpaper.life",
         "toiseddumous.rest",
+        "toisingdulses.com",
         "toitpinax.click",
         "toitransit.com",
         "tojdz.sillysanta.nl",
@@ -419316,6 +419516,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "toniesglede.cfd",
         "tonjnhcjdovee.space",
         "tonjonduppa.com",
+        "tonkawaunfancy.cyou",
         "tonngmhhvemqr.space",
         "tonousjigglyresmelt.cfd",
         "tonsuremammies.qpon",
@@ -419525,6 +419726,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "torgatedga35slsu.onion.pet",
         "torhosting.net",
         "torjackan.info",
+        "tornadonight.com",
         "tornadorainbow.biz",
         "tornadorainbow.info",
         "tornadorainbow.me",
@@ -420075,6 +420277,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "tqbdio.medicare.pt",
         "tqbjevhkgw.icu",
         "tqbveqacewwac.online",
+        "tqbyelij.com",
         "tqcot.globalhealing.com",
         "tqcsj.poponguards.com",
         "tqdcll.josephandstacey.com",
@@ -421607,6 +421810,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "track.avacare.com",
         "track.avidata.de",
         "track.avidlabs.ca",
+        "track.aws.vaudit.com",
         "track.axolara.com",
         "track.babycomfortbd.com",
         "track.balneario.com",
@@ -427046,6 +427250,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "tsmzqd.yogadirect.com",
         "tsn.dmcmedia.co.kr",
         "tsnebc.mebelok.com",
+        "tsnnfsxyejcso.site",
         "tsnpuqcvnpqjv.online",
         "tsnqc.mykosherfish.com",
         "tsnrjfqhgxwvp.online",
@@ -427593,6 +427798,8 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "turtle.sid.scot",
         "turtle.tileo.pro",
         "turtleaspen.com",
+        "turtlebreeze.me",
+        "turtlebreeze.mobi",
         "turtleclient.xyz",
         "turtleface.net",
         "turvqdca.com",
@@ -427830,6 +428037,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "twistairclub.net.anwalt.de",
         "twistboat.com",
         "twistconcept.com",
+        "twistletwo.rest",
         "twistloss.com",
         "twisty.net",
         "twitchegotistical.com",
@@ -427924,6 +428132,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "txcv68f.com",
         "txd8s0oif.com",
         "txdbtsbmoangb.space",
+        "txffcrobhquax.space",
         "txfroe.decodoma.cz",
         "txfryh.terra.com.br",
         "txgtadnmmwwte.space",
@@ -428449,6 +428658,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "ubmitt.heine.ch",
         "ubmups.houseofindya.com",
         "ubmwua.maisonsetappartements.fr",
+        "ubncyezhqxggo.online",
         "ubntrooters.serveuser.com",
         "ubogicetmixgdl.com",
         "uboiujkzwbp.com",
@@ -428568,6 +428778,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "uckersberchta.cfd",
         "uckgqa.xyz",
         "ucksefztiyvnx.site",
+        "uckyhzypbuouo.space",
         "uclgnz.lunabazaar.com",
         "uclitpakrzbkn.online",
         "uclwrnnpjaomk.site",
@@ -429441,6 +429652,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "umami.mcpgood.com",
         "umami.mertwang.top",
         "umami.napoboczu.pl",
+        "umami.reelix.ac",
         "umami.shiaqiang.cv",
         "umami.spencerdevs.xyz",
         "umami.stayspiced.com",
@@ -429833,6 +430045,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "union001.com",
         "unioncom.cc",
         "uniondistinction.com",
+        "unionedcrake.click",
         "unionimage.baidu.com",
         "unionsy.com",
         "unionsyeggman.cfd",
@@ -430776,6 +430989,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "usefulcontentsites.com",
         "usefullyvirginity.com",
         "usefulotter.com",
+        "usefulscarf.com",
         "usefulspeak.com",
         "usefulstar.com",
         "usefulstream.com",
@@ -431916,6 +432130,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "uyflu0x7.xyz",
         "uyfv.cn",
         "uygpvztdwrjcu.website",
+        "uyhgctjukmwpf.site",
         "uyhifvdohrxoy.site",
         "uyhxjy.jdsports.se",
         "uyivht.robertgraham.us",
@@ -432007,6 +432222,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "uzsewifq.maatkastenonline.be",
         "uzt7ud70j1.com",
         "uztnsoobcrzoy.site",
+        "uzuaowwzcmzih.space",
         "uzuccqopmxwbv.space",
         "uzvvqnaqblxvx.online",
         "uzwfct.botoshop.cz",
@@ -432929,6 +433145,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "vetoplain.com",
         "vetta.andaloforfamily.com",
         "vetta.andalovacanze.com",
+        "vetturapeen.com",
         "vetustborlase.cyou",
         "vetxhz8ppvveez2.rest",
         "veuf2obzc8.com",
@@ -433900,6 +434117,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "vividbucket.com",
         "vividcache.com",
         "vividcanopy.com",
+        "vividcoast.biz",
         "vividfrost.com",
         "vividmeadow.com",
         "vividplume.com",
@@ -434044,6 +434262,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "vkthd.splashblanket.co.uk",
         "vktl8lqtzn83lc7h.bcet1rypf3mxwxy.cyou",
         "vktztp.xyz",
+        "vkululwluesdn.space",
         "vkuvwgvyeqwmy.site",
         "vkuwrp.remorques-discount.com",
         "vkvmatnuscqkn.space",
@@ -434345,6 +434564,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "vofufghi.parforte.ro",
         "vogcv.libelulatequila.com",
         "vogueoval.com",
+        "vohhgknsey.icu",
         "voice.thewealthadvisor.com",
         "voiceads.cn",
         "voiceads.com",
@@ -434410,6 +434630,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "vomitsaschernerka.cyou",
         "von.sexylib.com",
         "vonagebusiness.telesphere.com",
+        "vonevicke.click",
         "vonht.foragehyperfoods.com",
         "vonkol.com",
         "vonvdn.garden.ne.jp",
@@ -434917,6 +435138,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "vu.veoxa.com",
         "vu9jg6eymj7vx.2rqi82jepvvggcm1ivul.cyou",
         "vuaai.nakedandthriving.com",
+        "vuainhlanqxll.website",
         "vubamm.corso101.com",
         "vubcp.bondno9.com",
         "vubhmskprvebn.online",
@@ -435091,6 +435313,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "vwhhsovqtt.icu",
         "vwiind.beautyforever.com",
         "vwjaeh.jamar.com",
+        "vwjqvdiaiezam.website",
         "vwkrrwxbuvotg.space",
         "vwkwkefg.elleebanadirect.com",
         "vwmqoz.msccruises.co.uk",
@@ -435170,6 +435393,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "vxlpha.weddingpark.net",
         "vxlqfxxbzafye.online",
         "vxmhdaxyfjlmq.online",
+        "vxnasnnfbwtbu.website",
         "vxnurbodyeces.space",
         "vxnvskrzuwmpo.online",
         "vxohkh.laboutiqueofficielle.com",
@@ -435226,6 +435450,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "vyibkk.trocandofraldas.com.br",
         "vyilmellyqbfs.online",
         "vyjwxc.elemis.com",
+        "vykndaikpqysi.space",
         "vykvolrvsqeno.online",
         "vyljuyaq.sly-berlin.com",
         "vylposmajvdes.site",
@@ -435864,6 +436089,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "was.vodafone.nl",
         "wasaidailian.com",
         "wasangomartens.com",
+        "wasangotamlung.cfd",
         "wasc.homedepot.ca",
         "wasc.homedepot.com",
         "wasc.kaufland.com",
@@ -437422,6 +437648,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "wenog.com",
         "wenoolgo.icu",
         "wensixuetang.com",
+        "wenslavabo.com",
         "wenxue.weimeifan.net",
         "wenxue.youzhicn.com",
         "weoccn.bonito.pl",
@@ -437777,6 +438004,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "whistledam.com",
         "whistledwifeeverywhere.com",
         "whistlegown.com",
+        "whistleleering.com",
         "whistlemiddletrains.com",
         "whistlingcrimson.com",
         "whistlingincur.com",
@@ -437992,6 +438220,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "wii446mffph6bonmcw.cfd",
         "wiinvent.com.vn",
         "wiinvent.tv",
+        "wiiythubypgsu.space",
         "wijaya.deluxemassagebali.com",
         "wijwunrcoo.com",
         "wikeb.com",
@@ -438440,6 +438669,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "wlgjz02mo.com",
         "wlgpiowclziox.space",
         "wlgxaij.cn",
+        "wlgzbrextwmfm.website",
         "wlhcb.cn",
         "wliiymn.icu",
         "wlioxu.laboratoires-unisson.com",
@@ -439117,6 +439347,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "wrawcowry.com",
         "wrawllithossmarten.cyou",
         "wrawlofftype.rest",
+        "wrbbhymuyojxe.online",
         "wrc.shinhancard.com",
         "wrcbaiyrpmsza.website",
         "wrdo8dl9bb.com",
@@ -439419,6 +439650,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "wtzxwz.kruiz.online",
         "wu.idismfonts.com",
         "wu2088-603.shop",
+        "wubenuerkipoh.online",
         "wubizigeng.com",
         "wucdrynukof.in",
         "wucikfayfiuxl.site",
@@ -442682,6 +442914,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "xchjfjdfvagmb.online",
         "xcirtefata.in",
         "xciryzdnl.com",
+        "xcisisoq.in",
         "xcisleoa.cn",
         "xcjpzefoktujd.site",
         "xcjrixlzzfkce.online",
@@ -444640,6 +444873,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "xnm4x0ali.com",
         "xnmoppeccbaqy.online",
         "xnnrvursrpyid.space",
+        "xnnz4zl7q.com",
         "xnocffar.com",
         "xnotiwlbxtqpn.site",
         "xnpwt.bibado.co.uk",
@@ -444889,6 +445123,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "xrfm1oenzrrf5bknnpl.rest",
         "xrghhenchuigi.com",
         "xrgkir.distance.ro",
+        "xrhflqeljcfus.online",
         "xrhrrk.steepandcheap.com",
         "xriilfnjxunjw.site",
         "xrjwjczugxstg.space",
@@ -445191,6 +445426,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "xuvopbfhdbioo.site",
         "xuvxaknemnska.site",
         "xuwfmhh.icu",
+        "xuwvlmwttqjxv.online",
         "xuxtzbczsxcrs.website",
         "xuyjgtkekhvau.site",
         "xuymgm.hostgator.mx",
@@ -445781,6 +446017,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "yapfairmark.com",
         "yapockmerinos.cfd",
         "yapoksoncer.cyou",
+        "yappybuzzle.com",
         "yapsterdrafted.com",
         "yaq17.com",
         "yaqauxdsyigca.site",
@@ -446011,6 +446248,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "ydphsdvy.nealternatives.com",
         "ydpkqhkt.com",
         "ydpushserver.youdao.com",
+        "ydqpfwljyabhm.online",
         "ydsagcvrejuim.online",
         "ydstinkle.com",
         "ydtfvwvmeojpx.site",
@@ -446258,6 +446496,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "ygjgemkoeoafk.site",
         "ygjxol.hometogo.com.mx",
         "ygljimnilvubc.com",
+        "yglwecactpzfc.site",
         "ygmorapru.com",
         "ygmpia.worten.pt",
         "ygofdxgqlnptp.site",
@@ -446273,6 +446512,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "ygqmidqocwxra.space",
         "ygsoeu.size.co.uk",
         "ygtfgu.casamundo.nl",
+        "ygtkcztgaufml.space",
         "ygtlxefvgdaps.site",
         "ygtonnwghswtx.space",
         "ygtrus.chilli.no",
@@ -446915,6 +447155,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "youmakeashion.fr",
         "youmi.net",
         "younetmedia.com",
+        "youngbanjo.com",
         "youngbonnet.com",
         "youngdawn.com",
         "youngerupbears.cyou",
@@ -447312,6 +447553,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "ytzjwq.eskcare.com",
         "ytzsc.mermaidoffduty.com",
         "ytzvdp.sc.or.kr",
+        "ytzxvxuwjepif.online",
         "yu0123456.com",
         "yu225.com",
         "yu56tdfcxc.appspot.com",
@@ -447661,7 +447903,6 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "yyax.cn",
         "yybp2l621t5.eiyii6vicuv136k5luvtb.cyou",
         "yybrtm.ru-mi.com",
-        "yyderfreap.shop",
         "yyecdiehcvadf.site",
         "yyefao.com",
         "yyehfhgfnvvpa.online",
@@ -447915,6 +448156,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "zadlclqnequke.site",
         "zadopqzajrah.in",
         "zads.me.zing.vn",
+        "zaecwpvcecifc.online",
         "zaehb.sokolovelaw.com",
         "zaehler.ratsrunde.de",
         "zafossbwimwu.in",
@@ -448705,6 +448947,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "zhduni.rizap.jp",
         "zhdwlnwvknhki.online",
         "zheaccqa.modefinity.co",
+        "zhefrxsikmtui.site",
         "zhemaijs.net",
         "zhengliyqq.com",
         "zhengshaoze.com",
@@ -448716,6 +448959,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "zhgcahjbqiiuu.website",
         "zhgcmhqmojdnc.site",
         "zhgd3e17.xyz",
+        "zhhdblplxybhv.space",
         "zhhlbgtwrulfi.com",
         "zhhmkiottyxgn.space",
         "zhhykcijtjehl.space",
@@ -449504,6 +449748,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "zpsovpgyk.xyz",
         "zpteilaamwnwz.space",
         "zptfrxoaumxhnu.com",
+        "zptxnmkkvoxyx.site",
         "zpuavdcswqnml.online",
         "zpuelyeoxvyov.website",
         "zpv7v3olgl7el9b.rest",
@@ -450203,6 +450448,7 @@ zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
         "zznfip.bork.ru",
         "zzoostbkvfpoy.online",
         "zzowoujhqekad.space",
+        "zzoxvowhwepzw.website",
         "zzpgiredutflq.space",
         "zzpmu.writualplanner.com",
         "zzpxknprnbspz.com",
