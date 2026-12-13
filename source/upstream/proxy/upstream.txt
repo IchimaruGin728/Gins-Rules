@@ -1,4 +1,3 @@
-404: Not Found
 # $ meta_title Sukka's Ruleset - Game Download
 # $ meta_description This file contains domains for Gam download CDN domains for Steam, Epic, Blizzard, Gog, Ubisoft, EA, Xbox, PlayStation, Riot, Bethesda and more.
 # $ meta_description No China CDN domains are included. Those domains are included in non_ip/domestic
@@ -264,3 +263,4 @@ DOMAIN-SUFFIX,bethesda.net
 DOMAIN-SUFFIX,bethesdagamestudios.com
 DOMAIN-SUFFIX,bethsoft.com
 
+404: Not Found
