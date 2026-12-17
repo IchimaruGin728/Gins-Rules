@@ -1,8 +1,7 @@
-404: Not Found
 # NAME: 深巷有喵的「Google」规则
 # AUTHOR: Rabbit-Spec
 # REPO: https://github.com/Rabbit-Spec/Surge
-# UPDATED: 2026.12.16 17:00:05
+# UPDATED: 2026.12.17 09:09:40
 # TOTAL: 25
 
 # ======= Matrix-io ========
@@ -32,3 +31,4 @@ DOMAIN-KEYWORD,google
 IP-CIDR,173.194.0.0/16,no-resolve
 IP-CIDR,74.125.0.0/16,no-resolve
 
+404: Not Found
