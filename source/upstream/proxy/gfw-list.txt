@@ -1134,6 +1134,7 @@ eesti.ee
 eevpn.com
 efksoft.com
 efukt.com
+ehgt.org
 eic-av.com
 eireinikotaerukai.com
 eksisozluk.com
@@ -2146,6 +2147,7 @@ itch.io
 itemfix.com
 itiger.com
 itigerup.com
+itsacg.com
 itshidden.com
 itweet.net
 iuhrdf.org
@@ -2714,6 +2716,7 @@ nfsc.press
 nfscofficial.com
 nftstorage.link
 nga.mil
+nhentai.com
 nhentai.net
 nic.cz.cc
 nic.gov
@@ -4490,7 +4493,7 @@ zyxel.com
 zzcloud.me
 
 +.kik.com
-+.poskotanews.com
++.slacker.com
 +.zzcloud.me
 +.1000giri.net
 +.10beasts.net
@@ -4781,7 +4784,7 @@ zzcloud.me
 +.askynz.net
 +.zhangzhehan.net
 +.zhangtianliang.com
-+.assembla.com
++.kichiku-doujinko.com
 +.zeronet.io
 +.zerohedge.com
 +.assimp.org
@@ -5099,7 +5102,7 @@ zzcloud.me
 +.businessinsider.com
 +.yobit.net
 +.busu.org
-+.kichiku-doujinko.com
++.buygpt.pro
 +.buzzorange.com
 +.buzzsprout.com
 +.bvpn.com
@@ -5625,6 +5628,7 @@ zzcloud.me
 +.eevpn.com
 +.efksoft.com
 +.efukt.com
++.ehgt.org
 +.eic-av.com
 +.eireinikotaerukai.com
 +.eksisozluk.com
@@ -6637,6 +6641,7 @@ zzcloud.me
 +.itemfix.com
 +.itiger.com
 +.itigerup.com
++.itsacg.com
 +.itshidden.com
 +.itweet.net
 +.iuhrdf.org
@@ -6733,9 +6738,9 @@ zzcloud.me
 +.kfor.com
 +.khatrimaza.org
 +.vpnsecure.me
-+.buygpt.pro
-+.0rz.tw
-+.nytcn.me
++.assembla.com
++.tigerbbs.com
++.pandora.com
 +.kimootoko.net
 +.kindle4rss.com
 +.kindleren.com
@@ -7205,6 +7210,7 @@ zzcloud.me
 +.nfscofficial.com
 +.nftstorage.link
 +.nga.mil
++.nhentai.com
 +.nhentai.net
 +.vid.me
 +.nic.gov
@@ -7268,7 +7274,7 @@ zzcloud.me
 +.nybooks.com
 +.nypost.com
 +.nyt.com
-+.killwall.com
++.nytcn.me
 +.nytco.com
 +.nyti.ms
 +.nytimes.com
@@ -7378,7 +7384,7 @@ zzcloud.me
 +.pandapow.co
 +.pandavpn-jp.com
 +.pandavpnpro.com
-+.pandora.com
++.killwall.com
 +.panoramio.com
 +.pao-pao.net
 +.parkansky.com
@@ -7511,7 +7517,7 @@ zzcloud.me
 +.pornstarbyface.com
 +.pornstarclub.com
 +.porntvblog.com
-+.000webhost.com
++.poskotanews.com
 +.post76.com
 +.post852.com
 +.uyghurpen.org
@@ -7856,7 +7862,7 @@ zzcloud.me
 +.skybet.com
 +.skyvegas.com
 +.skyxvpn.com
-+.slacker.com
++.0rz.tw
 +.slashine.onl
 +.sleazyfork.org
 +.slheng.com
@@ -8209,7 +8215,7 @@ zzcloud.me
 +.tibettruth.com
 +.tibetwrites.org
 +.tigerbbs.cn
-+.tigerbbs.com
++.000webhost.com
 +.tigerbrokers.com
 +.tigerbrokers.net
 +.tigerbrokers.nz
