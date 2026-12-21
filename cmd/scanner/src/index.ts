@@ -26,6 +26,8 @@ interface BuildStats {
 	topHits?: string;
 }
 
+const BUILD_NOTIFY_ENABLED = false;
+
 interface NotifyMessage {
 	text: string;
 	telegram: boolean;
@@ -149,17 +151,19 @@ export class BuildWorkflow extends WorkflowEntrypoint<Env, BuildStats> {
 			);
 		});
 
-		const summary = await step.do("generate-summary", async () => {
-			return await generateDailySummary(this.env, { ...stats, topHits });
-		});
-
-		await step.do("notify", async () => {
-			await this.env.GINS_RULES_QUEUE_NOTIFY.send({
-				text: summary,
-				telegram: true,
-				discord: true,
+		if (BUILD_NOTIFY_ENABLED) {
+			const summary = await step.do("generate-summary", async () => {
+				return await generateDailySummary(this.env, { ...stats, topHits });
 			});
-		});
+
+			await step.do("notify", async () => {
+				await this.env.GINS_RULES_QUEUE_NOTIFY.send({
+					text: summary,
+					telegram: true,
+					discord: true,
+				});
+			});
+		}
 
 		await step.do("warm-kv", async () => {
 			await populateHotRulesKV(this.env);
