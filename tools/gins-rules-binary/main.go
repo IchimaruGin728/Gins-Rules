@@ -91,7 +91,7 @@ func main() {
 }
 
 func hasDomainOnly(rs RuleSet) bool {
-	return len(rs.Domain) > 0 || len(rs.DomainSuffix) > 0 &&
+	return (len(rs.Domain) > 0 || len(rs.DomainSuffix) > 0) &&
 		len(rs.DomainKeyword) == 0 && len(rs.DomainRegex) == 0 &&
 		len(rs.DomainWildcard) == 0 && len(rs.IPCidr) == 0 &&
 		len(rs.IPAsn) == 0 && len(rs.ProcessName) == 0 && len(rs.UserAgent) == 0

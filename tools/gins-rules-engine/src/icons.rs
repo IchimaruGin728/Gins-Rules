@@ -17,12 +17,65 @@ struct RawIcon {
     url: Option<String>,
 }
 
+#[derive(Debug, Deserialize)]
+#[serde(untagged)]
+enum IconPayload {
+    List(Vec<RawIcon>),
+    Object { icons: Vec<RawIcon> },
+}
+
 #[derive(Debug, Serialize)]
 struct NormalizedIcon {
     name: String,
     url: String,
     source: String,
     theme: String,
+}
+
+/// Strip trailing commas before `]` or `}` outside of JSON string literals.
+fn strip_trailing_commas(input: &str) -> String {
+    let bytes = input.as_bytes();
+    let mut out = Vec::with_capacity(bytes.len());
+    let mut i = 0;
+    let mut in_string = false;
+
+    while i < bytes.len() {
+        let b = bytes[i];
+        if in_string {
+            out.push(b);
+            if b == b'\\' && i + 1 < bytes.len() {
+                i += 1;
+                out.push(bytes[i]);
+            } else if b == b'"' {
+                in_string = false;
+            }
+            i += 1;
+            continue;
+        }
+
+        if b == b'"' {
+            in_string = true;
+            out.push(b);
+            i += 1;
+            continue;
+        }
+
+        if b == b',' {
+            let mut j = i + 1;
+            while j < bytes.len() && bytes[j].is_ascii_whitespace() {
+                j += 1;
+            }
+            if j < bytes.len() && (bytes[j] == b']' || bytes[j] == b'}') {
+                i += 1;
+                continue;
+            }
+        }
+
+        out.push(b);
+        i += 1;
+    }
+
+    String::from_utf8(out).unwrap_or_else(|_| input.to_string())
 }
 
 pub async fn run(root: &str) -> Result<()> {
@@ -46,14 +99,33 @@ pub async fn run(root: &str) -> Result<()> {
         }
         let c = client.clone();
         join_set.spawn(async move {
-            println!("  [Icon] Downloading {}...", src.name);
+            let src_name = src.name.clone();
+            println!("  [Icon] Downloading {}...", src_name);
             let mut req = c.get(&src.url);
             if src.url.contains("kelee.one") {
                 req = req.header("User-Agent", "Loon/338 CFNetwork/1498.700.2 Darwin/23.6.0");
             }
-            let text = req.send().await?.text().await?;
+            let resp = match req.send().await {
+                Ok(r) => r,
+                Err(e) => return (src_name, Err(e.into())),
+            };
+            if !resp.status().is_success() {
+                return (src_name, Err(anyhow::anyhow!("HTTP {}", resp.status())));
+            }
+            let text = match resp.text().await {
+                Ok(t) => t,
+                Err(e) => return (src_name, Err(e.into())),
+            };
 
-            let raw: Vec<RawIcon> = serde_json::from_str(&text)?;
+            let cleaned = strip_trailing_commas(&text);
+            let payload: IconPayload = match serde_json::from_str(&cleaned) {
+                Ok(p) => p,
+                Err(e) => return (src_name, Err(e.into())),
+            };
+            let raw = match payload {
+                IconPayload::List(v) => v,
+                IconPayload::Object { icons } => icons,
+            };
             let mut normalized = Vec::new();
             for r in raw {
                 if let Some(url) = r.url {
@@ -67,15 +139,15 @@ pub async fn run(root: &str) -> Result<()> {
                     }
                 }
             }
-            Ok::<_, anyhow::Error>(normalized)
+            (src_name, Ok::<_, anyhow::Error>(normalized))
         });
     }
 
     while let Some(result) = join_set.join_next().await {
-        if let Ok(Ok(icons)) = result {
+        if let Ok((_, Ok(icons))) = result {
             all_icons.extend(icons);
-        } else if let Ok(Err(e)) = result {
-            eprintln!("  ❌ Error parsing icons: {}", e);
+        } else if let Ok((name, Err(e))) = result {
+            eprintln!("  ❌ Error parsing icons [{}]: {}", name, e);
         }
     }
 
