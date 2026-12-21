@@ -18,7 +18,7 @@
   { "name": "Sakura Square", "url": "https://raw.githubusercontent.com/baiitang/Sakura/main/Fileball/Fang/tubiao.json", "theme": "Square", "enabled": true },
   { "name": "Sakura Transparent", "url": "https://raw.githubusercontent.com/baiitang/Sakura/main/Fileball/Toun/tubiao.json", "theme": "Transparent", "enabled": true },
   { "name": "GiNi Transparent", "url": "https://raw.githubusercontent.com/ginibond/ginibond/main/Icons/Forward/tubiao.json", "theme": "Transparent", "enabled": true },
-  { "name": "Tfel Transparent", "url": "https://raw.githubusercontent.com/TFEL00/Emby/refs/heads/main/TFEL-Emby.json", "theme": "Transparent", "enabled": true },
+  { "name": "Tfel Transparent", "url": "https://raw.githubusercontent.com/TFEL00/Emby/refs/heads/main/TFEL-Emby.json", "theme": "Transparent", "enabled": false },
   { "name": "Gdnonono (Grindoo)", "url": "https://raw.githubusercontent.com/Grindoo/icon/refs/heads/main/icon.json", "theme": "Transparent", "enabled": true },
   { "name": "Tugepaopao Colorful", "url": "https://raw.githubusercontent.com/tugepaopao/Image-Storage/master/other/Colorful.json", "theme": "Vibrant", "enabled": true },
   { "name": "Tugepaopao Cute", "url": "https://raw.githubusercontent.com/tugepaopao/Image-Storage/master/other/Cute.json", "theme": "Cute", "enabled": true },
